@@ -32,24 +32,22 @@ export function getEffectiveRate(
   tenureMonths?: number,
   tenureDays?: number
 ): number {
-  // If user entered a custom rate and enabled custom rate mode, respect that custom rate directly
-  if (persona.useCustomRate && persona.customRate !== undefined && persona.customRate > 0) {
-    return Number(persona.customRate.toFixed(2));
-  }
-
   const effectiveDays = tenureDays ?? (persona.tenureUnit === 'days' ? persona.tenureDays : undefined);
   let rate = bank.baseRate ?? 0;
+  let matchedScheme: import('../types/bank').SpecialScheme | undefined;
 
   // Use RD tenure rates if user selected RD and bank defines distinct RD rates
   const ratesMatrix = (persona.depositType === 'RD' && bank.rdRatesByTenure && Object.keys(bank.rdRatesByTenure).length > 0)
     ? bank.rdRatesByTenure
     : bank.ratesByTenure;
 
+  const targetTenure = tenureMonths ?? persona.tenureMonths;
+
   // 1. Check if an odd-day special high-yield scheme matches (e.g. 222D, 399D, 400D, 444D, 555D, 1001D)
   // Odd-day promotional schemes are strictly for Term Deposits (FDs), not Recurring Deposits
   if (persona.depositType !== 'RD' && effectiveDays && bank.specialSchemes && bank.specialSchemes.length > 0) {
     // Exact or nearest special scheme within 10 days
-    const matchedScheme = bank.specialSchemes.find(
+    matchedScheme = bank.specialSchemes.find(
       (s) => Math.abs(s.days - effectiveDays) <= 10
     );
     if (matchedScheme) {
@@ -62,17 +60,52 @@ export function getEffectiveRate(
       }
     }
   } else {
-    const targetTenure = tenureMonths ?? persona.tenureMonths;
-    if (ratesMatrix && ratesMatrix[targetTenure] !== undefined) {
-      rate = ratesMatrix[targetTenure];
+    if (ratesMatrix && Object.keys(ratesMatrix).length > 0) {
+      if (ratesMatrix[targetTenure] !== undefined) {
+        rate = ratesMatrix[targetTenure];
+      } else {
+        // Fall back to the applicable statutory slab (highest defined slab <= targetTenure, or lowest slab if targetTenure < lowest)
+        const slabs = Object.keys(ratesMatrix)
+          .map(Number)
+          .filter((n) => !isNaN(n))
+          .sort((a, b) => b - a);
+        const matchedSlab = slabs.find((s) => targetTenure >= s) ?? slabs[slabs.length - 1];
+        if (matchedSlab !== undefined && ratesMatrix[matchedSlab] !== undefined) {
+          rate = ratesMatrix[matchedSlab];
+        }
+      }
     }
+    // Also check if any special scheme matches this standard tenure (e.g. 24M matches ~730 days)
+    if (persona.depositType !== 'RD' && bank.specialSchemes && bank.specialSchemes.length > 0) {
+      const approxDays = Math.round(targetTenure * 30.41);
+      const schemeForTenure = bank.specialSchemes.find(
+        (s) => Math.abs(s.days - approxDays) <= 15
+      );
+      if (schemeForTenure) {
+        matchedScheme = schemeForTenure;
+      }
+    }
+  }
+
+  // Age bonuses resolution:
+  // Precedence: tenure-specific senior bonus -> matchedScheme bonus -> bank global senior bonus
+  let seniorBonus = bank.seniorBonus ?? 0;
+  if (targetTenure && bank.seniorBonusByTenure && bank.seniorBonusByTenure[targetTenure] !== undefined) {
+    seniorBonus = bank.seniorBonusByTenure[targetTenure];
+  } else if (matchedScheme && typeof matchedScheme.seniorBonus === 'number') {
+    seniorBonus = matchedScheme.seniorBonus;
+  }
+
+  let superSeniorBonus = bank.superSeniorBonus ?? seniorBonus;
+  if (matchedScheme && typeof matchedScheme.superSeniorBonus === 'number') {
+    superSeniorBonus = matchedScheme.superSeniorBonus;
   }
 
   // Age bonuses
   if (persona.age >= 80) {
-    rate += (bank.superSeniorBonus ?? bank.seniorBonus ?? 0);
+    rate += superSeniorBonus;
   } else if (persona.age >= 60) {
-    rate += (bank.seniorBonus ?? 0);
+    rate += seniorBonus;
   }
 
   // Women depositor bonus
@@ -96,19 +129,32 @@ export function isTenureSupported(
   tenureMonths?: number,
   tenureDays?: number
 ): boolean {
+  const isPostOffice = bank.category === 'post_office' || bank.id.toLowerCase().includes('post');
+  const targetTenure = tenureMonths ?? persona.tenureMonths;
+
   if (persona.depositType === 'RD') {
     if (bank.rdSupported === false) return false;
     // Odd-day promotional schemes are strictly for Term Deposits (FDs)
     const effectiveDays = tenureDays ?? (persona.tenureUnit === 'days' ? persona.tenureDays : undefined);
     if (effectiveDays) return false;
 
-    const targetTenure = tenureMonths ?? persona.tenureMonths;
+    // Post Office Recurring Deposit (PORD) strictly offers only 60 months (5 years)
+    if (isPostOffice) {
+      return targetTenure === 60;
+    }
+
+    // Standard commercial / SFB / RRB recurring deposit tenures: 6 months to 120 months
+    if (targetTenure < 6 || targetTenure > 120) return false;
+
     const ratesMatrix = (bank.rdRatesByTenure && Object.keys(bank.rdRatesByTenure).length > 0)
       ? bank.rdRatesByTenure
       : bank.ratesByTenure;
 
     if (ratesMatrix && Object.keys(ratesMatrix).length > 0) {
-      return ratesMatrix[targetTenure] !== undefined;
+      const slabs = Object.keys(ratesMatrix).map(Number).filter((n) => !isNaN(n));
+      const minSlab = Math.min(...slabs);
+      const maxSlab = Math.max(...slabs);
+      return targetTenure >= minSlab && targetTenure <= maxSlab;
     }
     return bank.tenureMonths === targetTenure;
   }
@@ -128,9 +174,19 @@ export function isTenureSupported(
     return false;
   }
 
-  const targetTenure = tenureMonths ?? persona.tenureMonths;
+  // Post Office Time Deposit (POTD) only offers statutory terms: 1Y (12M), 2Y (24M), 3Y (36M), 5Y (60M)
+  if (isPostOffice) {
+    return [12, 24, 36, 60].includes(targetTenure);
+  }
+
+  // Standard commercial / SFB / RRB fixed deposit tenures: 1 month to 120 months (10 years)
+  if (targetTenure < 1 || targetTenure > 120) return false;
+
   if (bank.ratesByTenure && Object.keys(bank.ratesByTenure).length > 0) {
-    return bank.ratesByTenure[targetTenure] !== undefined;
+    const slabs = Object.keys(bank.ratesByTenure).map(Number).filter((n) => !isNaN(n));
+    const minSlab = Math.min(...slabs);
+    const maxSlab = Math.max(...slabs);
+    return targetTenure >= minSlab && targetTenure <= maxSlab;
   }
   return bank.tenureMonths === targetTenure;
 }

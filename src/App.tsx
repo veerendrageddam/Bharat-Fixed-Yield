@@ -10,18 +10,15 @@ import { TaxGuideScreen } from './components/TaxGuideScreen';
 import { DicgcSafetyScreen } from './components/DicgcSafetyScreen';
 import { CompareDrawer } from './components/CompareDrawer';
 import { BookingModal } from './components/BookingModal';
-import { SignInModal } from './components/SignInModal';
 import { ReportRateModal } from './components/ReportRateModal';
 import { PAN_INDIA_OPTION } from './data/jurisdictions';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<string>('command-center');
-  const [isDarkMode, setIsDarkMode] = useState<boolean>(false);
   const [selectedBankForInspection, setSelectedBankForInspection] = useState<BankData>(INITIAL_BANKS[0]);
   const [bookingBank, setBookingBank] = useState<BankData | null>(null);
   const [reportRateBank, setReportRateBank] = useState<BankData | null>(null);
   const [reportRateOpen, setReportRateOpen] = useState<boolean>(false);
-  const [signInOpen, setSignInOpen] = useState<boolean>(false);
   const [comparedBankIds, setComparedBankIds] = useState<string[]>([]);
 
   // Default Persona as shown in the user's provided screens
@@ -31,25 +28,13 @@ export default function App() {
     monthlyInstallment: 10000,
     tenureMonths: 36,
     compounding: 'maturity',
-    age: 62,
+    age: 35,
     gender: 'male',
     state: PAN_INDIA_OPTION.name,
     residency: 'resident',
     panLinked: true,
     form15HSubmitted: false,
   });
-
-  // Dark mode handler
-  useEffect(() => {
-    const root = document.documentElement;
-    if (isDarkMode) {
-      root.classList.add('dark');
-    } else {
-      root.classList.remove('dark');
-    }
-  }, [isDarkMode]);
-
-  const toggleDarkMode = () => setIsDarkMode((prev) => !prev);
 
   // Compare toggle
   const handleToggleCompare = (bank: BankData) => {
@@ -96,9 +81,6 @@ export default function App() {
       <Header
         activeTab={activeTab}
         setActiveTab={setActiveTab}
-        isDarkMode={isDarkMode}
-        toggleDarkMode={toggleDarkMode}
-        onOpenSignIn={() => setSignInOpen(true)}
       />
 
       {/* Main Content Viewport with smooth transitions */}
@@ -196,12 +178,6 @@ export default function App() {
         bank={bookingBank}
         persona={persona}
         onClose={() => setBookingBank(null)}
-      />
-
-      {/* Sign In & Account Modal */}
-      <SignInModal
-        isOpen={signInOpen}
-        onClose={() => setSignInOpen(false)}
       />
 
       {/* Community Rate Revision & Circular Submission Modal */}

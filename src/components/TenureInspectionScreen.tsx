@@ -16,8 +16,17 @@ import {
   Shield,
   FileText
 } from 'lucide-react';
+import {
+  ResponsiveContainer,
+  AreaChart,
+  Area,
+  XAxis,
+  YAxis,
+  Tooltip as RechartsTooltip,
+} from 'recharts';
 import { BankData, UserPersona } from '../types/bank';
-import { calculateYield, formatINR, getEffectiveRate } from '../utils/calculator';
+import { calculateYield, formatINR, formatLakhs, getEffectiveRate } from '../utils/calculator';
+import { useTheme } from '../context/ThemeContext';
 
 interface TenureInspectionScreenProps {
   bank: BankData;
@@ -32,6 +41,7 @@ export const TenureInspectionScreen: React.FC<TenureInspectionScreenProps> = ({
   onBack,
   onInvest,
 }) => {
+  const { isDark } = useTheme();
   const [form15HSubmitted, setForm15HSubmitted] = useState<boolean>(persona.form15HSubmitted);
 
   const depositAmount = persona.depositType === 'RD' ? (persona.monthlyInstallment ?? persona.principal) : persona.principal;
@@ -68,6 +78,21 @@ export const TenureInspectionScreen: React.FC<TenureInspectionScreenProps> = ({
   const isSenior = persona.age >= 60;
   const exemptionLimit = isSenior ? 50000 : 40000;
   const exceedsFY3 = calc.annualInterestFY3 > exemptionLimit;
+
+  // Group quarters dynamically by fiscal year for tenures extending up to 10 years (40 quarters)
+  const fyBreakdown = React.useMemo(() => {
+    const map = new Map<string, { label: string; interest: number; startQ: number; endQ: number }>();
+    calc.quarters.forEach((q) => {
+      const fy = q.fyLabel || `FY ${Math.ceil(q.quarter / 4)}`;
+      if (!map.has(fy)) {
+        map.set(fy, { label: fy, interest: 0, startQ: q.quarter, endQ: q.quarter });
+      }
+      const entry = map.get(fy)!;
+      entry.interest += q.interestEarned;
+      entry.endQ = q.quarter;
+    });
+    return Array.from(map.values());
+  }, [calc.quarters]);
 
   return (
     <div className="w-full min-h-screen bg-[#f7f9fb] dark:bg-[#0e1217] py-6 sm:py-10 px-4 sm:px-6 lg:px-12 flex justify-center transition-colors">
@@ -217,7 +242,7 @@ export const TenureInspectionScreen: React.FC<TenureInspectionScreenProps> = ({
                 <div className="flex items-center justify-between pb-3">
                   <div>
                     <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
-                      3-Year Compounding Acceleration
+                      {effectiveDays ? `${effectiveDays}-Day` : `${(persona.tenureMonths / 12).toFixed(persona.tenureMonths % 12 === 0 ? 0 : 1)}Y (${persona.tenureMonths}M)`} Compounding Acceleration
                     </h2>
                     <p className="text-xs text-slate-500 dark:text-slate-400">
                       Quarter-on-quarter capital base progression via continuous reinvestment
@@ -228,80 +253,86 @@ export const TenureInspectionScreen: React.FC<TenureInspectionScreenProps> = ({
                   </span>
                 </div>
 
-                {/* SVG Visualizer */}
-                <div className="w-full py-4">
-                  <svg className="w-full h-32 overflow-visible" preserveAspectRatio="none" viewBox="0 0 540 140">
-                    <defs>
-                      <linearGradient id="yieldGrad" x1="0" x2="0" y1="0" y2="1">
-                        <stop offset="0%" stopColor="#006c4a" stopOpacity="0.25" />
-                        <stop offset="100%" stopColor="#006c4a" stopOpacity="0.00" />
-                      </linearGradient>
-                    </defs>
-                    <line stroke="#c5c6cd" strokeDasharray="3 3" strokeWidth="0.75" x1="0" x2="540" y1="20" y2="20" />
-                    <line stroke="#c5c6cd" strokeDasharray="3 3" strokeWidth="0.75" x1="0" x2="540" y1="65" y2="65" />
-                    <line stroke="#c5c6cd" strokeDasharray="3 3" strokeWidth="0.75" x1="0" x2="540" y1="110" y2="110" />
-
-                    <polygon
-                      fill="url(#yieldGrad)"
-                      points="0,110 45,103 90,96 135,89 180,81 225,73 270,64 315,55 360,45 405,34 450,22 495,10 540,0 540,120 0,120"
-                    />
-                    <path
-                      d="M0,110 C45,103 90,96 135,89 C180,81 225,73 270,64 C315,55 360,45 405,34 C450,22 495,10 540,0"
-                      fill="none"
-                      stroke="#006c4a"
-                      strokeLinecap="round"
-                      strokeWidth="3"
-                    />
-                    <circle cx="0" cy="110" fill="#006c4a" r="4" />
-                    <circle cx="180" cy="81" fill="#006c4a" r="4" />
-                    <circle cx="360" cy="45" fill="#006c4a" r="4" />
-                    <circle cx="540" cy="0" fill="#10b981" r="5" />
-                  </svg>
+                {/* Dynamic Recharts Compounding Trajectory Visualizer */}
+                <div className="w-full py-2">
+                  <div className="w-full h-36">
+                    <ResponsiveContainer width="100%" height="100%" minWidth={0}>
+                      <AreaChart
+                        data={calc.timelineData}
+                        margin={{ top: 10, right: 10, left: 10, bottom: 0 }}
+                      >
+                        <defs>
+                          <linearGradient id="tenureYieldGrad" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="5%" stopColor="#10b981" stopOpacity={0.4} />
+                            <stop offset="95%" stopColor="#10b981" stopOpacity={0.0} />
+                          </linearGradient>
+                        </defs>
+                        <XAxis dataKey="period" stroke="#94a3b8" fontSize={11} />
+                        <YAxis
+                          stroke="#94a3b8"
+                          fontSize={11}
+                          tickFormatter={(val) => `₹${formatLakhs(val)}`}
+                        />
+                        <RechartsTooltip
+                          formatter={(val: any) => `₹${formatINR(Number(val) || 0)}`}
+                          labelFormatter={(label) => `Timeline: ${label}`}
+                          contentStyle={{
+                            backgroundColor: isDark ? '#161b22' : '#ffffff',
+                            borderColor: isDark ? '#30363d' : '#e2e8f0',
+                            color: isDark ? '#f0f3f6' : '#191c1e',
+                            borderRadius: '0.75rem',
+                            boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
+                            fontSize: '12px',
+                            fontWeight: 600,
+                          }}
+                          itemStyle={{ color: isDark ? '#f0f3f6' : '#191c1e' }}
+                          labelStyle={{ color: isDark ? '#9ba3af' : '#64748b', fontWeight: 700 }}
+                        />
+                        <Area
+                          type="monotone"
+                          dataKey="balance"
+                          name="Account Balance"
+                          stroke={isDark ? '#10b981' : '#006c4a'}
+                          strokeWidth={2.5}
+                          fillOpacity={1}
+                          fill="url(#tenureYieldGrad)"
+                        />
+                      </AreaChart>
+                    </ResponsiveContainer>
+                  </div>
                   <div className="flex justify-between items-center text-slate-500 dark:text-slate-400 text-[11px] pt-2 tabular-nums">
-                    <span>Start: ₹{formatINR(persona.principal)} (Q0)</span>
-                    <span>End Y1: ₹{formatINR(persona.principal + calc.annualInterestFY1)} (Q4)</span>
-                    <span>End Y2: ₹{formatINR(persona.principal + calc.annualInterestFY1 + calc.annualInterestFY2)} (Q8)</span>
+                    <span>Initial Deposit: ₹{formatINR(calc.totalInvested)}</span>
                     <span className="text-[#006c4a] dark:text-[#10b981] font-bold">
-                      Maturity: ₹{formatINR(calc.maturityAmount)} (Q12)
+                      {persona.compounding === 'maturity'
+                        ? `Maturity Corpus: ₹${formatINR(calc.maturityAmount)}`
+                        : `Total Delivered: ₹${formatINR(calc.totalInvested + calc.totalInterest)}`}
                     </span>
                   </div>
                 </div>
 
-                {/* Annualized Breakdown Strips */}
-                <div className="grid grid-cols-3 gap-2.5 pt-2">
-                  <div className="p-3 rounded-xl bg-white dark:bg-[#161b22] border border-slate-200/60 dark:border-slate-800 flex flex-col">
-                    <span className="text-[10px] font-semibold text-slate-500 dark:text-slate-400">FY 1 (Q1-Q4)</span>
-                    <span className="text-sm font-bold text-slate-900 dark:text-white tabular-nums">
-                      ₹{formatINR(calc.annualInterestFY1)}
-                    </span>
-                    <span className="text-[11px] text-[#006c4a] dark:text-[#10b981]">
-                      {((calc.annualInterestFY1 / persona.principal) * 100).toFixed(2)}% yield
-                    </span>
-                  </div>
-
-                  <div className="p-3 rounded-xl bg-white dark:bg-[#161b22] border border-slate-200/60 dark:border-slate-800 flex flex-col">
-                    <span className="text-[10px] font-semibold text-slate-500 dark:text-slate-400">FY 2 (Q5-Q8)</span>
-                    <span className="text-sm font-bold text-slate-900 dark:text-white tabular-nums">
-                      ₹{formatINR(calc.annualInterestFY2)}
-                    </span>
-                    <span className="text-[11px] text-[#006c4a] dark:text-[#10b981]">
-                      {((calc.annualInterestFY2 / persona.principal) * 100).toFixed(2)}% on orig.
-                    </span>
-                  </div>
-
-                  <div className="p-3 rounded-xl bg-white dark:bg-[#161b22] border border-slate-200/60 dark:border-slate-800 flex flex-col">
-                    <span className="text-[10px] font-semibold text-slate-500 dark:text-slate-400">FY 3 (Q9-Q12)</span>
-                    <span className="text-sm font-bold text-slate-900 dark:text-white tabular-nums">
-                      ₹{formatINR(calc.annualInterestFY3)}
-                    </span>
-                    <span
-                      className={`text-[11px] font-semibold ${
-                        exceedsFY3 ? 'text-rose-600 dark:text-rose-400' : 'text-[#006c4a] dark:text-[#10b981]'
-                      }`}
-                    >
-                      {exceedsFY3 ? `Exceeds ₹${Math.round(exemptionLimit / 1000)}k` : 'Exempt'}
-                    </span>
-                  </div>
+                {/* Dynamic Annualized Breakdown Strips (FY1 through FY10) */}
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 pt-2 max-h-48 overflow-y-auto">
+                  {fyBreakdown.map((fy) => {
+                    const exceedsExemption = fy.interest > exemptionLimit;
+                    const yieldPct = ((fy.interest / depositAmount) * 100).toFixed(2);
+                    return (
+                      <div key={fy.label} className="p-3 rounded-xl bg-white dark:bg-[#161b22] border border-slate-200/60 dark:border-slate-800 flex flex-col">
+                        <span className="text-[10px] font-semibold text-slate-500 dark:text-slate-400">
+                          {fy.label} (Q{fy.startQ}-Q{fy.endQ})
+                        </span>
+                        <span className="text-sm font-bold text-slate-900 dark:text-white tabular-nums">
+                          ₹{formatINR(fy.interest)}
+                        </span>
+                        <span
+                          className={`text-[11px] font-semibold ${
+                            exceedsExemption ? 'text-rose-600 dark:text-rose-400' : 'text-[#006c4a] dark:text-[#10b981]'
+                          }`}
+                        >
+                          {yieldPct}% • {exceedsExemption ? `> ₹${Math.round(exemptionLimit / 1000)}k` : 'Exempt'}
+                        </span>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
 

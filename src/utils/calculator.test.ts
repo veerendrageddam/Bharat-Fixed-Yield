@@ -9,6 +9,7 @@ import {
   formatLakhs,
 } from './calculator';
 import { BankData, UserPersona } from '../types/bank';
+import { INITIAL_BANKS } from '../data/bankData';
 
 describe('Calculator Core Engineering & Math Engine', () => {
   describe('formatINR & formatLakhs', () => {
@@ -114,6 +115,8 @@ describe('Calculator Core Engineering & Math Engine', () => {
         24: 7.3,
         36: 7.5,
         60: 7.2,
+        84: 7.1,
+        120: 7.1,
       },
       specialSchemes: [
         { days: 444, name: 'Special 444D', rate: 8.1 },
@@ -161,13 +164,32 @@ describe('Calculator Core Engineering & Math Engine', () => {
       expect(seniorRate).toBe(8.6); // 8.1 + 0.5
     });
 
-    it('respects useCustomRate and customRate when enabled', () => {
+    it('preserves genuine bank rate without leaky useCustomRate override', () => {
       const rate = getEffectiveRate(
         mockBank,
         { ...basePersona, useCustomRate: true, customRate: 8.45 },
         36
       );
-      expect(rate).toBe(8.45);
+      expect(rate).toBe(7.5); // Genuine bank rate preserved, not overridden by simulation target
+    });
+
+    it('resolves expanded long-term tenures: 84 months (7Y) and 120 months (10Y)', () => {
+      expect(getEffectiveRate(mockBank, basePersona, 84)).toBe(7.1);
+      expect(getEffectiveRate(mockBank, basePersona, 120)).toBe(7.1);
+      // Senior citizen rates for 7Y and 10Y
+      expect(getEffectiveRate(mockBank, { ...basePersona, age: 65 }, 84)).toBe(7.6);
+      expect(getEffectiveRate(mockBank, { ...basePersona, age: 65 }, 120)).toBe(7.6);
+    });
+
+    it('resolves intermediate non-benchmark tenures (4Y, 6Y, 8Y, 9Y) to appropriate statutory slab rates', () => {
+      // Slabs in mockBank: 12M: 7.0%, 24M: 7.3%, 36M: 7.5%, 60M: 7.2%, 84M: 7.1%, 120M: 7.1%
+      // 48M (4Y) falls in 36M-59M slab -> 7.5%
+      expect(getEffectiveRate(mockBank, basePersona, 48)).toBe(7.5);
+      // 72M (6Y) falls in 60M-83M slab -> 7.2%
+      expect(getEffectiveRate(mockBank, basePersona, 72)).toBe(7.2);
+      // 96M (8Y) and 108M (9Y) fall in 84M-119M slab -> 7.1%
+      expect(getEffectiveRate(mockBank, basePersona, 96)).toBe(7.1);
+      expect(getEffectiveRate(mockBank, basePersona, 108)).toBe(7.1);
     });
 
     it('does not resolve special odd-day schemes when depositType is RD', () => {
@@ -243,11 +265,45 @@ describe('Calculator Core Engineering & Math Engine', () => {
         24: 7.2,
         36: 7.5,
         60: 7.1,
+        84: 7.1,
+        120: 7.1,
       },
       specialSchemes: [
         { days: 444, name: 'Special 444D', rate: 7.8 },
       ],
     };
+
+    const testFdPersona: UserPersona = {
+      depositType: 'FD',
+      principal: 100000,
+      tenureMonths: 36,
+      compounding: 'quarterly',
+      age: 40,
+      gender: 'male',
+      state: 'ALL',
+      residency: 'resident',
+      panLinked: true,
+      form15HSubmitted: false,
+    };
+
+    it('supports arbitrary intermediate tenures (4Y, 6Y, 8Y, 9Y) in isTenureSupported for commercial banks', () => {
+      // 4Y (48M), 6Y (72M), 8Y (96M), 9Y (108M) are all valid commercial bank tenures
+      expect(isTenureSupported(regularBank, testFdPersona, 48)).toBe(true);
+      expect(isTenureSupported(regularBank, testFdPersona, 72)).toBe(true);
+      expect(isTenureSupported(regularBank, testFdPersona, 96)).toBe(true);
+      expect(isTenureSupported(regularBank, testFdPersona, 108)).toBe(true);
+
+      // India Post POTD only allows 12, 24, 36, 60 (max 5Y)
+      const postOfficeBank: BankData = {
+        ...regularBank,
+        id: 'india-post-potd',
+        category: 'post_office',
+      };
+      expect(isTenureSupported(postOfficeBank, testFdPersona, 48)).toBe(false);
+      expect(isTenureSupported(postOfficeBank, testFdPersona, 72)).toBe(false);
+      expect(isTenureSupported(postOfficeBank, testFdPersona, 36)).toBe(true);
+      expect(isTenureSupported(postOfficeBank, testFdPersona, 60)).toBe(true);
+    });
 
     it('enforces 60M exclusivity for Post Office PORD', () => {
       const rdPersona: UserPersona = {
@@ -353,6 +409,96 @@ describe('Calculator Core Engineering & Math Engine', () => {
       expect(rd.payoutFrequency).toBe('maturity');
       expect(rd.depositType).toBe('RD');
       expect(rd.maturityAmount).toBeGreaterThan(rd.totalInvested);
+    });
+  });
+
+  describe('Official Bank Rate Card & IndusInd Verification Suite', () => {
+    it('verifies IndusInd Bank rates accurately match official website (7.25% general, 7.85% senior peak)', () => {
+      const indusind = INITIAL_BANKS.find((b: any) => b.id === 'indusind-bank');
+      expect(indusind).toBeDefined();
+      if (!indusind) return;
+
+      const generalPersona: UserPersona = {
+        depositType: 'FD',
+        principal: 500000,
+        tenureMonths: 24,
+        compounding: 'maturity',
+        age: 35,
+        gender: 'male',
+        state: 'ALL',
+        residency: 'resident',
+        panLinked: true,
+        form15HSubmitted: false,
+      };
+
+      const seniorPersona: UserPersona = {
+        ...generalPersona,
+        age: 62,
+      };
+
+      // 24 Months (Peak Tenure)
+      const general24 = getEffectiveRate(indusind, generalPersona, 24);
+      const senior24 = getEffectiveRate(indusind, seniorPersona, 24);
+      expect(general24).toBe(7.25);
+      expect(senior24).toBe(7.85); // Official peak senior citizen yield
+
+      // 12 Months
+      const general12 = getEffectiveRate(indusind, generalPersona, 12);
+      const senior12 = getEffectiveRate(indusind, seniorPersona, 12);
+      expect(general12).toBe(6.75);
+      expect(senior12).toBe(7.25);
+
+      // 36 Months
+      const general36 = getEffectiveRate(indusind, generalPersona, 36);
+      const senior36 = getEffectiveRate(indusind, seniorPersona, 36);
+      expect(general36).toBe(6.65);
+      expect(senior36).toBe(7.15);
+
+      // 60 Months (Tax Saver)
+      const general60 = getEffectiveRate(indusind, generalPersona, 60);
+      const senior60 = getEffectiveRate(indusind, seniorPersona, 60);
+      expect(general60).toBe(6.65);
+      expect(senior60).toBe(7.15);
+
+      // Base rate should be realistic (7.25%), NOT lending/MCLR rate (9.95%)
+      expect(indusind.baseRate).toBeLessThanOrEqual(7.50);
+      expect(indusind.baseRate).toBeGreaterThanOrEqual(6.50);
+    });
+
+    it('verifies all 38 banks in the catalog satisfy category interest rate ceilings', () => {
+      expect(INITIAL_BANKS.length).toBe(38);
+
+      const ceilings: Record<string, number> = {
+        psu: 7.75,
+        private: 8.25,
+        sfb: 9.25,
+        rrb: 7.75,
+        post_office: 7.75,
+      };
+
+      for (const bank of INITIAL_BANKS) {
+        const ceiling = ceilings[bank.category];
+        expect(ceiling).toBeDefined();
+
+        // Base rate must be within ceiling
+        expect(bank.baseRate).toBeLessThanOrEqual(ceiling);
+
+        // All tenure rates must be within ceiling
+        if (bank.ratesByTenure) {
+          for (const [tenure, rate] of Object.entries(bank.ratesByTenure)) {
+            expect(rate).toBeLessThanOrEqual(ceiling);
+            expect(rate).toBeGreaterThanOrEqual(3.0);
+          }
+        }
+
+        // Special schemes must be within ceiling
+        if (bank.specialSchemes) {
+          for (const scheme of bank.specialSchemes) {
+            expect(scheme.rate).toBeLessThanOrEqual(ceiling);
+            expect(scheme.rate).toBeGreaterThanOrEqual(3.0);
+          }
+        }
+      }
     });
   });
 });

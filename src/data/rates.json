@@ -34,7 +34,9 @@
         "12": 7.85,
         "24": 8,
         "36": 8.15,
-        "60": 7.75
+        "60": 7.75,
+        "84": 7.5,
+        "120": 7.5
       },
       "specialTenure": "1001 Days (8.40%)",
       "specialSchemes": [
@@ -98,7 +100,9 @@
         "12": 7.75,
         "24": 8.1,
         "36": 8,
-        "60": 7.5
+        "60": 7.5,
+        "84": 7.25,
+        "120": 7.25
       },
       "specialTenure": "2 Years 2 Days (8.25%)",
       "specialSchemes": [
@@ -156,7 +160,9 @@
         "12": 7.75,
         "24": 8,
         "36": 8,
-        "60": 7.5
+        "60": 7.5,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "1500 Days (8.25%)",
       "specialSchemes": [
@@ -216,7 +222,9 @@
         "12": 7.6,
         "24": 7.8,
         "36": 7.9,
-        "60": 7.25
+        "60": 7.25,
+        "84": 7.25,
+        "120": 7.25
       },
       "specialTenure": "444 Days (8.15%)",
       "specialSchemes": [
@@ -276,7 +284,9 @@
         "12": 7.25,
         "24": 7.5,
         "36": 7.5,
-        "60": 7.25
+        "60": 7.25,
+        "84": 7.25,
+        "120": 7.25
       },
       "specialTenure": "18M to 24M (8.00%)",
       "specialSchemes": [
@@ -334,7 +344,9 @@
         "12": 7.25,
         "24": 7.25,
         "36": 7.2,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "560 Days (8.05%)",
       "specialSchemes": [
@@ -388,7 +400,9 @@
         "12": 6.6,
         "24": 7,
         "36": 7,
-        "60": 7
+        "60": 7,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "55 Months (7.40%)",
       "seniorBonus": 0.5,
@@ -448,7 +462,9 @@
         "12": 6.7,
         "24": 7.2,
         "36": 7,
-        "60": 7
+        "60": 7,
+        "84": 6.9,
+        "120": 6.9
       },
       "specialTenure": "15M to 18M (7.25%)",
       "seniorBonus": 0.5,
@@ -502,7 +518,9 @@
         "12": 6.7,
         "24": 7.1,
         "36": 7.1,
-        "60": 7
+        "60": 7,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "17 Months (7.20%)",
       "specialSchemes": [
@@ -556,7 +574,9 @@
         "12": 7.1,
         "24": 7.15,
         "36": 7,
-        "60": 6.2
+        "60": 6.2,
+        "84": 6.2,
+        "120": 6.2
       },
       "specialTenure": "390 Days (7.40%)",
       "specialSchemes": [
@@ -610,7 +630,9 @@
         "12": 6.5,
         "24": 7.25,
         "36": 7.25,
-        "60": 7
+        "60": 7,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "500 Days (7.90%)",
       "specialSchemes": [
@@ -643,7 +665,7 @@
       "name": "IndusInd Bank",
       "subTitle": "Premier Scheduled Private Lender • Industry-Leading Private Sector FD Yields",
       "category": "private",
-      "badge": "Highest Private Bank Yield (7.75%)",
+      "badge": "Top Private Bank Yield (7.25% / 7.85% Senior)",
       "categoryTag": "Private Bank (CRISIL AA+)",
       "ratingAgency": "CRISIL",
       "rating": "AA+ / Stable",
@@ -664,20 +686,25 @@
       "fdSupported": true,
       "rdSupported": true,
       "status": "active",
-      "baseRate": 10.2,
+      "baseRate": 7.25,
       "ratesByTenure": {
-        "12": 10,
-        "24": 10.2,
-        "36": 10.2,
+        "12": 6.75,
+        "24": 7.25,
+        "36": 6.65,
         "60": 6.65
       },
-      "specialTenure": "1Y 7M (7.75%)",
+      "seniorBonusByTenure": {
+        "24": 0.6
+      },
+      "specialTenure": "2 Years to < 3 Years (7.25%)",
       "specialSchemes": [
         {
-          "name": "IndusInd 1Y7M",
-          "days": 579,
-          "rate": 7.75,
-          "badge": "Peak IndusInd 7.75%"
+          "name": "IndusInd 2Y-3Y Peak",
+          "days": 730,
+          "rate": 7.25,
+          "seniorBonus": 0.6,
+          "superSeniorBonus": 0.75,
+          "badge": "Peak IndusInd 7.25%"
         }
       ],
       "seniorBonus": 0.5,
@@ -685,11 +712,11 @@
       "womenBonus": 0,
       "lastVerified": "2026-11-30T10:50:27.316Z",
       "sourceUrl": "https://www.indusind.com/",
-      "circularUrl": "https://www.indusind.com/in/en/personal/rates.html",
-      "effectiveDate": "w.e.f. September 10, 2024",
+      "circularUrl": "https://www.indusind.com/in/en/personal/rates/deposit-rates.html",
+      "effectiveDate": "w.e.f. October 30, 2024",
       "callable": true,
       "retailCapCr": 3,
-      "verificationStatus": "live_synced"
+      "verificationStatus": "circular_verified"
     },
     "yes-bank": {
       "id": "yes-bank",
@@ -723,7 +750,9 @@
         "12": 7.25,
         "24": 7.75,
         "36": 7.25,
-        "60": 7.25
+        "60": 7.25,
+        "84": 7.25,
+        "120": 7.25
       },
       "specialTenure": "18 Months (7.75%)",
       "specialSchemes": [
@@ -777,7 +806,9 @@
         "12": 6.6,
         "24": 6.9,
         "36": 6.7,
-        "60": 6.6
+        "60": 6.6,
+        "84": 6.6,
+        "120": 6.6
       },
       "specialTenure": "400 Days (7.40%)",
       "specialSchemes": [
@@ -831,7 +862,9 @@
         "12": 6.8,
         "24": 7,
         "36": 6.75,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days Amrit Vrishti (7.25%)",
       "specialSchemes": [
@@ -891,7 +924,9 @@
         "12": 6.85,
         "24": 7.15,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "399 Days Tiranga Plus (7.25%)",
       "specialSchemes": [
@@ -945,7 +980,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days PNB Uttam (7.25%)",
       "specialSchemes": [
@@ -999,7 +1036,9 @@
         "12": 6.75,
         "24": 6.75,
         "36": 6.7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "333 Days Union Samriddhi (7.40%)",
       "specialSchemes": [
@@ -1056,7 +1095,9 @@
         "12": 6.85,
         "24": 6.85,
         "36": 6.8,
-        "60": 6.7
+        "60": 6.7,
+        "84": 6.7,
+        "120": 6.7
       },
       "specialTenure": "444 Days Canara Dhanvarsha (7.25%)",
       "specialSchemes": [
@@ -1110,7 +1151,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 6.5,
-        "60": 6
+        "60": 6,
+        "84": 6,
+        "120": 6
       },
       "specialTenure": "666 Days Star Dhan Vriddhi (7.30%)",
       "specialSchemes": [
@@ -1176,7 +1219,9 @@
         "12": 7,
         "24": 7,
         "36": 7,
-        "60": 6.75
+        "60": 6.75,
+        "84": 6.75,
+        "120": 6.75
       },
       "specialTenure": "400 Days (7.30%)",
       "seniorBonus": 0.5,
@@ -1339,7 +1384,9 @@
         "12": 7,
         "24": 6.65,
         "36": 6.65,
-        "60": 6.65
+        "60": 6.65,
+        "84": 6.65,
+        "120": 6.65
       },
       "specialTenure": "1 Year (7.00%)",
       "specialSchemes": [
@@ -1394,7 +1441,9 @@
         "12": 6.45,
         "24": 6.45,
         "36": 6.5,
-        "60": 7
+        "60": 7,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "1000 Days TGB Sahasra (7.50%)",
       "specialSchemes": [
@@ -1470,7 +1519,9 @@
         "12": 6.9,
         "24": 6.85,
         "36": 6.8,
-        "60": 6.7
+        "60": 6.7,
+        "84": 6.7,
+        "120": 6.7
       },
       "specialTenure": "444 Days Special (7.25%)",
       "seniorBonus": 0.5,
@@ -1525,7 +1576,9 @@
         "12": 6.85,
         "24": 6.85,
         "36": 6.8,
-        "60": 6.7
+        "60": 6.7,
+        "84": 6.7,
+        "120": 6.7
       },
       "specialTenure": "444 Days (7.25%)",
       "seniorBonus": 0.5,
@@ -1580,7 +1633,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days (7.15%)",
       "seniorBonus": 0.5,
@@ -1638,7 +1693,9 @@
         "12": 6.85,
         "24": 7,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "399 Days (7.20%)",
       "seniorBonus": 0.5,
@@ -1693,7 +1750,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 6.5,
-        "60": 6
+        "60": 6,
+        "84": 6,
+        "120": 6
       },
       "specialTenure": "666 Days (7.25%)",
       "seniorBonus": 0.5,
@@ -1749,7 +1808,9 @@
         "12": 6.8,
         "24": 6.75,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days (7.20%)",
       "seniorBonus": 0.5,
@@ -1804,7 +1865,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days DBGB Uttam (7.20%)",
       "specialSchemes": [
@@ -1859,7 +1922,9 @@
         "12": 6.85,
         "24": 6.85,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days (7.25%)",
       "specialSchemes": [
@@ -1917,7 +1982,9 @@
         "12": 6.8,
         "24": 7,
         "36": 6.75,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days (7.25%)",
       "specialSchemes": [
@@ -1972,7 +2039,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days (7.20%)",
       "specialSchemes": [
@@ -2027,7 +2096,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days (7.20%)",
       "specialSchemes": [
@@ -2082,7 +2153,9 @@
         "12": 6.85,
         "24": 6.85,
         "36": 6.7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days (7.25%)",
       "specialSchemes": [
@@ -2137,7 +2210,9 @@
         "12": 6.8,
         "24": 7,
         "36": 6.75,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days (7.25%)",
       "specialSchemes": [
@@ -2526,27 +2601,32 @@
       "verificationStatus": "circular_verified"
     },
     "indusind-bank": {
-      "baseRate": 10.2,
+      "baseRate": 7.25,
       "ratesByTenure": {
-        "12": 10,
-        "24": 10.2,
-        "36": 10.2,
+        "12": 6.75,
+        "24": 7.25,
+        "36": 6.65,
         "60": 6.65
       },
-      "specialTenure": "1Y 7M (7.75%)",
+      "seniorBonusByTenure": {
+        "24": 0.6
+      },
+      "specialTenure": "2 Years to < 3 Years (7.25%)",
       "specialSchemes": [
         {
-          "name": "IndusInd 1Y7M",
-          "days": 579,
-          "rate": 7.75,
-          "badge": "Peak IndusInd 7.75%"
+          "name": "IndusInd 2Y-3Y Peak",
+          "days": 730,
+          "rate": 7.25,
+          "seniorBonus": 0.6,
+          "superSeniorBonus": 0.75,
+          "badge": "Peak IndusInd 7.25%"
         }
       ],
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "circularUrl": "https://www.indusind.com/in/en/personal/rates.html",
-      "effectiveDate": "w.e.f. September 10, 2024",
+      "circularUrl": "https://www.indusind.com/in/en/personal/rates/deposit-rates.html",
+      "effectiveDate": "w.e.f. October 30, 2024",
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.indusind.com/",

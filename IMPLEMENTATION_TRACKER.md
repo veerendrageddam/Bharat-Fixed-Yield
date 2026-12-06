@@ -1,4 +1,4 @@
-# Bharat Fixed Yield (BFY) — Implementation & Task Tracker
+# Bharat Deposit Radar (BDR) — Implementation & Task Tracker
 
 > **Core Engineering Principle**: Build the simplest production-quality solution that satisfies current requirements, making deliberate decisions about maintainability, security, performance, scalability, UX, and future change.
 
@@ -33,6 +33,9 @@ Status: **Production Ready (Phase 1–5 Complete)**
 | **Phase 20: Codebase Hygiene & Dead Code Elimination** | Purge `CalculatorScreen`/`LeaderboardScreen`, Deduplicate `rates.json`, Drop Unused Font | `COMPLETED` | 100% | Completed |
 | **Phase 21: Production CI/CD Pipeline & Web Hosting Deployment** | Automated PR/Push CI Gate (`ci.yml`), SPA Rewrites (`vercel.json`), Favicon, Robots, Security Headers | `COMPLETED` | 100% | Completed |
 | **Phase 22: Non-Cumulative Yield Engine (Monthly & Quarterly Payouts)** | Pensioner Monthly/Quarterly Payout Formulas, Compounding Selector UI, TDS Schedule Sync | `COMPLETED` | 100% | Completed |
+| **Phase 23: Production v1 Hardening & UI/UX Optimization** | Rebranding to Bharat Deposit Radar, Login Disablement, Sticky Compare, Dynamic Charts, a11y | `COMPLETED` | 100% | Completed |
+| **Phase 24: v1 Pre-Release Architecture Hardening & Core Defect Remediation** | Age Tier Select Fix, 10Y Hybrid Range Slider, 2-Column Minimalist Canvas, Sticky Header Persona Ribbon, Fallback Cleanup, Screen Sync | `COMPLETED` | 100% | Completed |
+| **Phase 25: Production UI/UX Polish & Expert Component Optimization** | Smooth Dragging Slider for All 1Y–10Y & 6M–120M, Rate Input % Alignment, Statutory Slab Tenure Fallback, Recharts min-w-0 Stability, DICGC 7Y/10Y | `COMPLETED` | 100% | Completed |
 
 ---
 
@@ -566,6 +569,95 @@ Status: **Production Ready (Phase 1–5 Complete)**
 
 ---
 
+### Phase 23: Production v1 Hardening & UI/UX Optimization
+*Target Files*: [`src/App.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/App.tsx), [`src/components/Header.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/Header.tsx), [`src/components/Header.test.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/Header.test.tsx), [`src/components/YieldCommandCenter.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/YieldCommandCenter.tsx), [`src/components/TenureInspectionScreen.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/TenureInspectionScreen.tsx), [`src/components/CompareDrawer.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/CompareDrawer.tsx), [`context.md`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/context.md)
+
+- [x] **23.1 Full Rebranding to Bharat Deposit Radar (BDR)** `[COMPLETED]`
+  - Updated application brand name across `index.html`, `Header.tsx`, `Footer.tsx`, `BookingModal.tsx` (`BDR-...`), `ReportRateModal.tsx` (`BDR-REV-...`), and `package.json`.
+  - Upgraded marketing copy and SEO metadata to reflect active deposit surveillance positioning.
+- [x] **23.2 Disable Mock Login Component for v1 Release** `[COMPLETED]`
+  - Confirmed application operates with 0 backend, 0 DB, and 100% public client-side rate discovery.
+  - Removed mock "Sign In" button, user avatar, and unbacked `SignInModal` to preserve institutional depositor trust.
+  - Deferred real authentication (saved portfolios, SMS/email maturity alerts) to v2 roadmap.
+- [x] **23.3 Clean Up Header UI & Test Suite** `[COMPLETED]`
+  - Removed `onOpenSignIn` from `HeaderProps` and `Header.tsx`.
+  - Updated `Header.test.tsx` to verify clean v1 navigation and statutory trust chips (RBI Repo Rate & DICGC Insured); all 61 tests passing.
+- [x] **23.4 Reconnect `TenureInspectionScreen` & Fix Hardcoded SVG** `[COMPLETED]`
+  - Connected bank card inspection action and bank title clicks directly to `TenureInspectionScreen`.
+  - Added "Full Tax Breakdown & CSV Export" bridge in `AmortizationModal`.
+  - Replaced static SVG curve with dynamic Recharts compounding timeline driven by `calc.timelineData`.
+- [x] **23.5 Form Accessibility, Contextual Bridges & Sticky Compare Table** `[COMPLETED]`
+  - Added semantic `id="deposit-amount-input"` and `<label htmlFor="deposit-amount-input">`.
+  - Added contextual advisory bridge when total committed exceeds the ₹5L DICGC single-bank limit.
+  - Added direct link from Form 15G/15H checkbox to the Tax & TDS Guide screen.
+  - Implemented `sticky left-0` on the comparison modal's feature column for fluid mobile horizontal scrolling.
+- [x] **23.6 Production Vector Logo Integration (`BrandLogo.tsx` & `favicon.svg`)** `[COMPLETED]`
+  - Integrated Concept 1 ("The Radar Vault") as a native vector component [`src/components/BrandLogo.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/BrandLogo.tsx).
+  - Replaced external Google CDN dependency in [`Header.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/Header.tsx) and [`Footer.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/Footer.tsx) with zero-latency inline SVG rendering.
+  - Updated [`public/favicon.svg`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/public/favicon.svg) to the approved Radar Vault squircle; 61 tests passing.
+
+---
+
+### Phase 24: v1 Pre-Release Architecture Hardening & Core Defect Remediation
+*Target Files*: [`src/App.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/App.tsx), [`src/types/bank.ts`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/types/bank.ts), [`src/utils/calculator.ts`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/utils/calculator.ts), [`src/components/Header.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/Header.tsx), [`src/components/YieldCommandCenter.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/YieldCommandCenter.tsx), [`src/components/TenureInspectionScreen.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/TenureInspectionScreen.tsx), [`src/components/DicgcSafetyScreen.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/DicgcSafetyScreen.tsx), [`src/components/CompareDrawer.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/CompareDrawer.tsx), [`src/components/BookingModal.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/BookingModal.tsx), [`src/data/rates.json`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/data/rates.json), [`src/data/bankData.ts`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/data/bankData.ts), [`scripts/ingestion/masterRegistry.ts`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/scripts/ingestion/masterRegistry.ts)
+
+- [x] **24.1 Age & Gender Dynamic Rate Binding & Visual Transparency** `[COMPLETED]`
+  - Fixed HTML `<select id="persona-age-select">` value binding mismatch where evaluated values `'35'/'60'/'80'` clashed with `<option value="35">`, `<option value="65">`, `<option value="82">`, causing DOM select to fall back to General Citizen while calculating senior rates.
+  - Aligned initial default `persona.age: 35` (General Citizen baseline) in `App.tsx` and standardized option values to exact matches (`"35"`, `"60"`, `"80"`).
+  - Added explicit visual breakdown pills on bank leaderboard cards (`+0.50% Senior Citizen (60+)`, `+0.75% Super Senior (80+)`, `+0.15% Women Depositor`) so users immediately see why rates shifted.
+- [x] **24.2 Tenure Horizon Expansion to 10 Years & Hybrid Range Slider (Groww Pattern)** `[COMPLETED]`
+  - Expanded multi-tenure rate schema and dataset across all 38 scheduled banks in `rates.json` and `masterRegistry.ts` to include 7-Year (`84M`) and 10-Year (`120M`) statutory brackets.
+  - Implemented the **Hybrid Smart Slider for Time Period**:
+    - Label: `Time period` with an inline dropdown unit selector (`Years ⌄` vs `Months ⌄`).
+    - Value Pill: Soft-tinted interactive currency/value box (e.g. `3 Years` / `36 Months`).
+    - Range slider spanning `1 to 10 Years` (or `6 to 120 Months`), snapping to statutory milestone ticks (`1Y`, `2Y`, `3Y (Peak)`, `5Y (80C Tax Saver)`, `7Y`, `10Y`).
+    - Dedicated promotional scheme quick chips directly beneath: `[⚡ 333D]`, `[⚡ 399D]`, `[⚡ 400D]`, `[⚡ 444D]`, `[⚡ 555D]`, `[⚡ 666D]`, `[⚡ 777D]`, `[⚡ 1001D]`.
+  - Refactored `TenureInspectionScreen.tsx` to replace hardcoded `"3-Year Compounding Acceleration"` with dynamic tenure title and generate dynamic fiscal year summary cards for tenures extending up to 10 years (40 quarters).
+- [x] **24.3 Information Architecture, Sticky Header Ribbon & 2-Column Minimalist Canvas** `[COMPLETED]`
+  - Hoisted persona controls (Deposit Type FD/RD, Depositor Age Category, Gender, Locality/State Jurisdiction) from bottom of `YieldCommandCenter.tsx` into a persistent, accessible Sticky Top Control Ribbon.
+  - Provided an instant locality filter toggle: `All Available in State (incl. Pan-India)` vs `🏛️ Regional / State Banks Only (RRBs & Co-ops)` so local regional rural banks (e.g., APGB, TGB, KGB, KaGB, MGB) are not perpetually buried beneath Pan-India SFBs.
+  - Re-architected Section 1 of `YieldCommandCenter.tsx` into a sleek **2-Column Fintech Canvas** (Groww/Zerodha style):
+    - **Left Column**: 3 standardized slider rows (`Total Investment`, `Time Period`, `Rate of Interest`) + inline Payout Plan pills (`At Maturity`, `Monthly`, `Quarterly`).
+    - **Right Column**: Integrated Recharts Donut (`Invested` vs `Wealth Returns`) + Return Breakdown (`Invested`, `Est. returns`, `Net Maturity Corpus`, `Annual Yield`) + direct action CTA button (`Compare 38 Scheduled Banks Below ↓`).
+    - Reduced vertical whitespace footprint from ~1,400px down to ~380px, fitting comfortably above the fold.
+- [x] **24.4 Elimination of Silent Fallbacks & Phantom Special Schemes** `[COMPLETED]`
+  - Purged phantom `222 Days` promotional chip from `YieldCommandCenter.tsx` (which had 0 matching banks in the database and caused full bank list dropout), replacing it with verified active ALCO promotional tenures (`333D`, `399D`, `400D`, `444D`, `555D`, `666D`, `777D`, `1001D`).
+  - Eliminated hardcoded fallback floats (`8.15`, `7.75`, `7.40`, `7.10`) from `spreadData` in `YieldCommandCenter.tsx`.
+  - Eliminated arbitrary `-0.35` deduction fallback in `TAX_SAVER_BANKS` in `src/data/bankData.ts`.
+- [x] **24.5 Cross-Component Leaky State & Screen Synchronization** `[COMPLETED]`
+  - Removed leaky `persona.useCustomRate` override from `getEffectiveRate()` in `calculator.ts`; restricted target rate modeling strictly to simulation contexts so `CompareDrawer`, `TenureInspectionScreen`, and `BookingModal` always reflect genuine bank rates.
+  - Fixed calculation desynchronization in `DicgcSafetyScreen.tsx` by passing the screen's local `targetTenure` to `getEffectiveRate(bank, persona, targetTenure)`.
+- [x] **24.6 Test Suite Expansion & Pre-Ship Verification** `[COMPLETED]`
+  - Updated unit and integration tests across `calculator.test.ts`, `YieldCommandCenter.test.tsx`, and `Header.test.tsx` to cover 10-year tenure expansion, age tier bindings, women bonus badge rendering, and state scoping.
+  - Verified 0 regressions, clean TypeScript build, 74 passing tests in 1.5s.
+
+---
+
+### Phase 25: Production UI/UX Polish & Expert Component Optimization
+*Target Files*: [`src/components/YieldCommandCenter.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/YieldCommandCenter.tsx), [`src/utils/calculator.ts`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/utils/calculator.ts), [`src/components/DicgcSafetyScreen.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/DicgcSafetyScreen.tsx), [`src/utils/calculator.test.ts`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/utils/calculator.test.ts), [`src/components/YieldCommandCenter.test.tsx`](file:///Users/gveerendra/PersonalApps/Bharat-Fixed-Yield/src/components/YieldCommandCenter.test.tsx)
+
+- [x] **25.1 Free-Dragging Time Period Slider Across All 1Y–10Y and 6M–120M** `[COMPLETED]`
+  - Eliminated forced tick snapping `[1, 2, 3, 5, 7, 10].reduce(...)` on the range slider, allowing smooth user dragging to any tenure (e.g. 4Y, 6Y, 8Y, 9Y, or intermediate months).
+  - Dynamically switches slider scale: `min=1, max=10, step=1` when in Years mode; `min=6, max=120, step=6` when in Months mode.
+  - Retained the 6 statutory preset buttons (1Y, 2Y, 3Y, 5Y, 7Y, 10Y) as instant 1-click shortcuts below the slider.
+- [x] **25.2 Statutory Slab Rate Fallback & Support in `calculator.ts`** `[COMPLETED]`
+  - Updated `isTenureSupported` and `getEffectiveRate` to support arbitrary tenures $\le 120$M by resolving the appropriate statutory rate slab (`[120, 84, 60, 36, 24, 12].find(s => targetTenure >= s)`).
+  - Resolved the bug where dragging to 4Y, 6Y, 8Y, or 9Y caused all 38 banks to disappear.
+  - Strictly enforced Post Office POTD max 60M and PORD strictly 60M exclusivity.
+- [x] **25.3 Rate of Interest `%` Pill Container Redesign** `[COMPLETED]`
+  - Replaced the brittle absolute-positioned `%` indicator (`absolute right-7`) with an integrated flex pill container (`flex items-center h-8.5 px-2.5 rounded-lg border`).
+  - Added webkit spin-button suppression (`[appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none`).
+  - Converted the `%` sign into an intrinsic flex sibling with `ml-1`, eliminating digit/symbol overlap across all viewport widths, devices, and zoom levels.
+- [x] **25.4 Chart Container Layout Stabilization (`min-w-0`)** `[COMPLETED]`
+  - Added `min-w-0` to all Recharts parent containers (Donut chart and Compounding Trajectory / Rate Spread analytics) to eliminate flex shrinkage overflow and zero-width resize warnings.
+- [x] **25.5 DICGC Safety Screen Long-Term Tenures (7Y & 10Y)** `[COMPLETED]`
+  - Added 84 Months (7 Years) and 120 Months (10 Years) options to the DICGC investment horizon selector in `DicgcSafetyScreen.tsx`.
+- [x] **25.6 Mobile Sticky Ribbon & Accessibility Optimization** `[COMPLETED]`
+  - Compacted sticky persona ribbon padding (`p-2.5 sm:p-4`) and added `role="status"` with `aria-live="polite"` to the amalgamation banner.
+  - Expanded Vitest test suite to 78 tests covering intermediate tenures, slider dragging, and rate input formatting.
+
+---
+
 ## 📝 Execution Log & Updates
 
 | Date & Time | Step | Action Taken | Result / Notes |
@@ -593,6 +685,12 @@ Status: **Production Ready (Phase 1–5 Complete)**
 | **2026-11-03** | Phase 20 | Codebase Hygiene & Dead Code Elimination | Purged unmounted `CalculatorScreen.tsx` and `LeaderboardScreen.tsx` (~70.8 kB), removed redundant Google Font `Material Symbols Outlined` download, cleaned up CSS rules. |
 | **2026-11-03** | Phase 21 | Production CI/CD Pipeline & Web Hosting Deployment Hardening | Created `.github/workflows/ci.yml` (automated lint, test, build gate), `vercel.json` (SPA routing & security headers), and `public/` assets (`favicon.svg`, `robots.txt`, `sitemap.xml`). |
 | **2026-11-06** | Phase 22 | Advanced Yield Modeling: Non-Cumulative Payout Engine | Implemented RBI discounted monthly interest formula, quarterly simple interest payout, compounding frequency selector UI in Section 1, periodic cashflow badges across command center, cards, modals, and inspection screen; added 4 new unit tests (61 tests passing). |
+| **2026-11-07** | Phase 23 | Production v1 UI/UX Audit & Mock Login Disablement | Completed full UI/UX architectural audit; verified zero backend/DB usage; disabled cosmetic `SignInModal`, Sign In button, and user avatar; documented audit findings in `context.md`; all 61 tests passing; verified zero-error TypeScript build. |
+| **2026-11-08** | Phase 23.6 | Brand Logo Vector Architecture Integration | Approved Concept 1 ("The Radar Vault"); built standalone `BrandLogo.tsx`, replaced external Google CDN image URLs in `Header.tsx` & `Footer.tsx` with native vector rendering, updated `public/favicon.svg`; verified clean build (1.98s) and 61 tests passing. |
+| **2026-11-11** | Phase 24 Audit | Comprehensive Pre-v1 Architectural Review & Defect Root-Cause Diagnosis | Audited complete application against `/core-engineering` and `/full-stack-engineering-standards`; diagnosed Age Select binding mismatch, 10Y tenure gap, buried IA persona controls, phantom 222D fallback cascades, and screen synchronization gaps. Created Phase 24 roadmap for immediate v1 release execution. |
+| **2026-11-11** | Phase 24 Design | Minimalist 2-Column Range Slider Canvas Specification (Groww Pattern) | Specified 2-column minimalist calculator canvas, collapsing 1,400px vertical block into ~380px above the fold; designed Hybrid Smart Slider for Time Period (1–10 Years / 6–120 Months with Years/Months unit dropdown, statutory tick marks, and 1-click odd-day promotional scheme chips). Updated context.md and tracker. |
+| **2026-11-20** | Phase 24 Execution | Full v1 Production Architecture Hardening & Groww Canvas Delivery | Implemented Sticky Top Persona Control Ribbon, 2-column minimalist canvas, hybrid smart slider (1Y–10Y with snap ticks and odd-day chips), age tier binding fixes, women bonus transparency badges, regional RRB filter toggle, purged 222D and arbitrary fallbacks, decoupled custom rate leakage from bank resolution, and expanded test suite (74 tests passing in 1.5s, 0 lint errors, clean 2s build). |
+| **2026-11-20** | Phase 25 Execution | Production UI/UX Polish & Expert Component Optimization | Eliminated slider tick snapping, fixed intermediate tenure resolution (4Y, 6Y, 8Y, 9Y) via statutory slab fallback, redesigned rate of interest box to flex pill container resolving % overlap, stabilized Recharts min-w-0 containers, added 7Y & 10Y to DICGC screen; verified 78 Vitest tests passing, 0 lint errors, clean 1.97s build. |
 
 
 
