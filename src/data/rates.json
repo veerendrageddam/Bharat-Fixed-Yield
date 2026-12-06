@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-16T08:50:32.763Z",
+  "lastUpdated": "2026-11-30T10:52:12.982Z",
   "version": "2.2.0",
   "source": "RBI Scheduled Bank Disclosures, MoF Gazettes & Official Rate Cards",
   "banks": {
@@ -360,7 +360,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0.1,
-      "lastVerified": "2026-11-16T08:47:55.408Z",
+      "lastVerified": "2026-11-30T10:49:49.156Z",
       "sourceUrl": "https://www.ujjivansfb.bank.in/personal/deposits/regular-fixed-deposits",
       "circularUrl": "https://www.ujjivansfb.bank.in/personal/deposits/regular-fixed-deposits",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -590,7 +590,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-16T08:48:27.100Z",
+      "lastVerified": "2026-11-30T10:50:20.712Z",
       "sourceUrl": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "circularUrl": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "effectiveDate": "w.e.f. August 20, 2024",
@@ -651,7 +651,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-16T08:48:29.925Z",
+      "lastVerified": "2026-11-30T10:50:24.578Z",
       "sourceUrl": "https://www.idfcfirstbank.com/interest-rate/deposits",
       "circularUrl": "https://www.idfcfirstbank.com/interest-rate/deposits",
       "effectiveDate": "w.e.f. October 16, 2024",
@@ -686,14 +686,12 @@
       "fdSupported": true,
       "rdSupported": true,
       "status": "active",
-      "baseRate": 7.25,
+      "baseRate": 10.2,
       "ratesByTenure": {
-        "12": 6.75,
-        "24": 7.25,
-        "36": 6.65,
-        "60": 6.65,
-        "84": 6.65,
-        "120": 6.65
+        "12": 10,
+        "24": 10.2,
+        "36": 10.2,
+        "60": 6.65
       },
       "seniorBonusByTenure": {
         "24": 0.6
@@ -712,7 +710,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-16T08:48:32.231Z",
+      "lastVerified": "2026-11-30T10:50:27.316Z",
       "sourceUrl": "https://www.indusind.com/",
       "circularUrl": "https://www.indusind.com/in/en/personal/rates/deposit-rates.html",
       "effectiveDate": "w.e.f. October 30, 2024",
@@ -768,7 +766,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-16T08:48:33.604Z",
+      "lastVerified": "2026-11-30T10:50:28.407Z",
       "sourceUrl": "https://www.yesbank.in/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rates",
       "circularUrl": "https://www.yesbank.in/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rates",
       "effectiveDate": "w.e.f. August 5, 2024",
@@ -824,7 +822,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-16T08:48:36.321Z",
+      "lastVerified": "2026-11-30T10:50:31.271Z",
       "sourceUrl": "https://www.federalbank.co.in/",
       "circularUrl": "https://www.federalbank.co.in/deposit-rate",
       "effectiveDate": "w.e.f. September 16, 2024",
@@ -942,7 +940,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
-      "lastVerified": "2026-11-16T08:48:56.794Z",
+      "lastVerified": "2026-11-30T10:50:50.881Z",
       "sourceUrl": "https://www.bankofbaroda.in/interest-rates-and-service-charges/deposit-interest-rates",
       "circularUrl": "https://www.bankofbaroda.in/interest-rates-and-service-charges/deposit-interest-rates",
       "effectiveDate": "w.e.f. October 3, 2024",
@@ -998,7 +996,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.8,
       "womenBonus": 0.15,
-      "lastVerified": "2026-11-16T08:49:01.093Z",
+      "lastVerified": "2026-11-30T10:50:55.485Z",
       "sourceUrl": "https://www.pnbindia.in/deposit-interest-rates.html",
       "circularUrl": "https://www.pnbindia.in/deposit-interest-rates.html",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1054,7 +1052,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0.1,
-      "lastVerified": "2026-11-16T08:49:17.595Z",
+      "lastVerified": "2026-11-30T10:51:11.986Z",
       "sourceUrl": "https://www.unionbankofindia.co.in/english/interest-rates.aspx",
       "fallbackUrls": [
         "https://www.unionbankofindia.co.in/"
@@ -1113,7 +1111,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0.1,
-      "lastVerified": "2026-11-16T08:49:19.276Z",
+      "lastVerified": "2026-11-30T10:51:13.662Z",
       "sourceUrl": "https://canarabank.com/interest-rates-deposit",
       "circularUrl": "https://canarabank.com/interest-rates-deposit",
       "effectiveDate": "w.e.f. October 5, 2024",
@@ -1174,7 +1172,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.65,
       "womenBonus": 0.1,
-      "lastVerified": "2026-11-16T08:49:19.389Z",
+      "lastVerified": "2026-11-30T10:51:13.740Z",
       "sourceUrl": "https://bankofindia.co.in/interest-rates/deposit-rates",
       "fallbackUrls": [
         "https://bankofindia.co.in/deposit-interest-rates",
@@ -1237,7 +1235,7 @@
           "badge": "Special 400D (7.30%)"
         }
       ],
-      "lastVerified": "2026-11-16T08:49:22.924Z",
+      "lastVerified": "2026-11-30T10:51:17.434Z",
       "sourceUrl": "https://www.saraswatbank.com/",
       "circularUrl": "https://www.saraswatbank.com/",
       "effectiveDate": "w.e.f. September 10, 2024",
@@ -1291,7 +1289,7 @@
       "seniorBonus": 0,
       "superSeniorBonus": 0,
       "womenBonus": 0,
-      "lastVerified": "2026-11-16T08:49:24.835Z",
+      "lastVerified": "2026-11-30T10:51:19.133Z",
       "sourceUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
       "circularUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
       "effectiveDate": "w.e.f. October 1, 2024 (MoF Order Q3 FY25)",
@@ -1345,7 +1343,7 @@
       "seniorBonus": 0,
       "superSeniorBonus": 0,
       "womenBonus": 0,
-      "lastVerified": "2026-11-16T08:49:25.921Z",
+      "lastVerified": "2026-11-30T10:51:20.247Z",
       "sourceUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
       "circularUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
       "effectiveDate": "w.e.f. October 1, 2024 (MoF Order Q3 FY25)",
@@ -1403,7 +1401,7 @@
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
       "sourceUrl": "https://apgb.bank.in/banking-products/deposits/deposit-interest-rates",
-      "lastVerified": "2026-11-16T08:49:27.943Z",
+      "lastVerified": "2026-11-30T10:51:22.831Z",
       "circularUrl": "https://apgb.bank.in/banking-products/deposits/deposit-interest-rates",
       "effectiveDate": "w.e.f. October 1, 2024",
       "callable": true,
@@ -1481,7 +1479,7 @@
       "fallbackUrls": [
         "https://tgb.bank.in/"
       ],
-      "lastVerified": "2026-11-16T08:49:29.560Z",
+      "lastVerified": "2026-11-30T10:51:24.089Z",
       "circularUrl": "https://tgb.bank.in/deposit-interest-rates",
       "effectiveDate": "w.e.f. August 1, 2024",
       "callable": true,
@@ -1537,7 +1535,7 @@
           "badge": "Special 444D (7.25%)"
         }
       ],
-      "lastVerified": "2026-11-16T08:49:30.384Z",
+      "lastVerified": "2026-11-30T10:51:25.046Z",
       "sourceUrl": "https://keralagbank.com/",
       "circularUrl": "https://keralagbank.com/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1594,7 +1592,7 @@
           "badge": "Special 444D (7.25%)"
         }
       ],
-      "lastVerified": "2026-11-16T08:49:32.987Z",
+      "lastVerified": "2026-11-30T10:51:27.679Z",
       "sourceUrl": "https://karnatakagraminbank.com/",
       "circularUrl": "https://karnatakagraminbank.com/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1651,7 +1649,7 @@
           "badge": "Special 400D (7.15%)"
         }
       ],
-      "lastVerified": "2026-11-16T08:49:49.489Z",
+      "lastVerified": "2026-11-30T10:51:44.180Z",
       "sourceUrl": "https://mahagramin.bank.in/",
       "fallbackUrls": [
         "https://mahagramin.in/"
@@ -1711,7 +1709,7 @@
           "badge": "Special 399D (7.20%)"
         }
       ],
-      "lastVerified": "2026-11-16T08:50:05.992Z",
+      "lastVerified": "2026-11-30T10:51:44.773Z",
       "sourceUrl": "https://bggb.in/",
       "circularUrl": "https://bggb.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1768,7 +1766,7 @@
           "badge": "Special 666D (7.25%)"
         }
       ],
-      "lastVerified": "2026-11-16T08:50:07.641Z",
+      "lastVerified": "2026-11-30T10:51:46.763Z",
       "sourceUrl": "https://aryavart-rrb.com/",
       "circularUrl": "https://aryavart-rrb.com/",
       "effectiveDate": "w.e.f. September 1, 2024",
@@ -1826,7 +1824,7 @@
           "badge": "Special 444D (7.20%)"
         }
       ],
-      "lastVerified": "2026-11-16T08:50:10.629Z",
+      "lastVerified": "2026-11-30T10:51:50.209Z",
       "sourceUrl": "https://jkgb.in/",
       "circularUrl": "https://jkgb.in/",
       "effectiveDate": "w.e.f. September 15, 2024",
@@ -1884,7 +1882,7 @@
       "superSeniorBonus": 0.8,
       "womenBonus": 0.15,
       "sourceUrl": "https://dbgb.in/",
-      "lastVerified": "2026-11-16T08:50:12.711Z",
+      "lastVerified": "2026-11-30T10:51:52.727Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://dbgb.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1944,7 +1942,7 @@
       "fallbackUrls": [
         "https://odishabank.bank.in/"
       ],
-      "lastVerified": "2026-11-16T08:50:13.876Z",
+      "lastVerified": "2026-11-30T10:51:53.880Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://odishabank.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -2001,7 +1999,7 @@
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
       "sourceUrl": "https://rmgb.in/",
-      "lastVerified": "2026-11-16T08:50:30.379Z",
+      "lastVerified": "2026-11-30T10:52:10.381Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://rmgb.in/",
       "effectiveDate": "w.e.f. June 15, 2024",
@@ -2058,7 +2056,7 @@
       "superSeniorBonus": 0.8,
       "womenBonus": 0.15,
       "sourceUrl": "https://bgvb.in/",
-      "lastVerified": "2026-11-16T08:50:30.775Z",
+      "lastVerified": "2026-11-30T10:52:10.922Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://bgvb.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -2115,7 +2113,7 @@
       "superSeniorBonus": 0.8,
       "womenBonus": 0.15,
       "sourceUrl": "https://agvbank.co.in/",
-      "lastVerified": "2026-11-16T08:50:31.324Z",
+      "lastVerified": "2026-11-30T10:52:11.481Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://agvbank.co.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -2172,7 +2170,7 @@
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
       "sourceUrl": "https://www.tamilnadugramabank.com/",
-      "lastVerified": "2026-11-16T08:50:32.197Z",
+      "lastVerified": "2026-11-30T10:52:12.428Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://www.tamilnadugramabank.com/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -2229,7 +2227,7 @@
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
       "sourceUrl": "https://mgbank.co.in/",
-      "lastVerified": "2026-11-16T08:50:32.763Z",
+      "lastVerified": "2026-11-30T10:52:12.982Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://mgbank.co.in/",
       "effectiveDate": "w.e.f. June 15, 2024",
@@ -2448,7 +2446,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.ujjivansfb.bank.in/personal/deposits/regular-fixed-deposits",
-      "lastVerified": "2026-11-16T08:47:55.408Z",
+      "lastVerified": "2026-11-30T10:49:49.156Z",
       "verificationStatus": "live_synced"
     },
     "hdfc-bank": {
@@ -2566,7 +2564,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
-      "lastVerified": "2026-11-16T08:48:27.100Z",
+      "lastVerified": "2026-11-30T10:50:20.712Z",
       "verificationStatus": "circular_verified"
     },
     "idfc-first-bank": {
@@ -2599,15 +2597,15 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.idfcfirstbank.com/interest-rate/deposits",
-      "lastVerified": "2026-11-16T08:48:29.925Z",
+      "lastVerified": "2026-11-30T10:50:24.578Z",
       "verificationStatus": "circular_verified"
     },
     "indusind-bank": {
-      "baseRate": 7.25,
+      "baseRate": 10.2,
       "ratesByTenure": {
-        "12": 6.75,
-        "24": 7.25,
-        "36": 6.65,
+        "12": 10,
+        "24": 10.2,
+        "36": 10.2,
         "60": 6.65
       },
       "seniorBonusByTenure": {
@@ -2632,7 +2630,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.indusind.com/",
-      "lastVerified": "2026-11-16T08:48:32.231Z",
+      "lastVerified": "2026-11-30T10:50:27.316Z",
       "verificationStatus": "live_synced"
     },
     "yes-bank": {
@@ -2660,7 +2658,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.yesbank.in/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rates",
-      "lastVerified": "2026-11-16T08:48:33.604Z",
+      "lastVerified": "2026-11-30T10:50:28.407Z",
       "verificationStatus": "circular_verified"
     },
     "federal-bank": {
@@ -2688,7 +2686,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.federalbank.co.in/",
-      "lastVerified": "2026-11-16T08:48:36.321Z",
+      "lastVerified": "2026-11-30T10:50:31.271Z",
       "verificationStatus": "live_synced"
     },
     "sbi-bank": {
@@ -2750,7 +2748,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.bankofbaroda.in/interest-rates-and-service-charges/deposit-interest-rates",
-      "lastVerified": "2026-11-16T08:48:56.794Z",
+      "lastVerified": "2026-11-30T10:50:50.881Z",
       "verificationStatus": "circular_verified"
     },
     "pnb-bank": {
@@ -2778,7 +2776,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.pnbindia.in/deposit-interest-rates.html",
-      "lastVerified": "2026-11-16T08:49:01.093Z",
+      "lastVerified": "2026-11-30T10:50:55.485Z",
       "verificationStatus": "circular_verified"
     },
     "union-bank": {
@@ -2806,7 +2804,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.unionbankofindia.co.in/english/interest-rates.aspx",
-      "lastVerified": "2026-11-16T08:49:17.595Z",
+      "lastVerified": "2026-11-30T10:51:11.986Z",
       "verificationStatus": "circular_verified"
     },
     "canara-bank": {
@@ -2834,7 +2832,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://canarabank.com/interest-rates-deposit",
-      "lastVerified": "2026-11-16T08:49:19.276Z",
+      "lastVerified": "2026-11-30T10:51:13.662Z",
       "verificationStatus": "circular_verified"
     },
     "bank-of-india": {
@@ -2867,7 +2865,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://bankofindia.co.in/interest-rates/deposit-rates",
-      "lastVerified": "2026-11-16T08:49:19.389Z",
+      "lastVerified": "2026-11-30T10:51:13.740Z",
       "verificationStatus": "circular_verified"
     },
     "saraswat-bank": {
@@ -2895,7 +2893,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.saraswatbank.com/",
-      "lastVerified": "2026-11-16T08:49:22.924Z",
+      "lastVerified": "2026-11-30T10:51:17.434Z",
       "verificationStatus": "circular_verified"
     },
     "post-office-potd": {
@@ -2923,7 +2921,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
-      "lastVerified": "2026-11-16T08:49:24.835Z",
+      "lastVerified": "2026-11-30T10:51:19.133Z",
       "verificationStatus": "official_gazette"
     },
     "post-office-pord": {
@@ -2951,7 +2949,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
-      "lastVerified": "2026-11-16T08:49:25.921Z",
+      "lastVerified": "2026-11-30T10:51:20.247Z",
       "verificationStatus": "official_gazette"
     },
     "apgb-bank": {
@@ -2979,7 +2977,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://apgb.bank.in/banking-products/deposits/deposit-interest-rates",
-      "lastVerified": "2026-11-16T08:49:27.943Z",
+      "lastVerified": "2026-11-30T10:51:22.831Z",
       "verificationStatus": "live_synced"
     },
     "tgb-bank": {
@@ -3025,7 +3023,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://tgb.bank.in/deposit-interest-rates",
-      "lastVerified": "2026-11-16T08:49:29.560Z",
+      "lastVerified": "2026-11-30T10:51:24.089Z",
       "verificationStatus": "live_synced"
     },
     "kgb-bank": {
@@ -3053,7 +3051,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://keralagbank.com/",
-      "lastVerified": "2026-11-16T08:49:30.384Z",
+      "lastVerified": "2026-11-30T10:51:25.046Z",
       "verificationStatus": "circular_verified"
     },
     "kagb-bank": {
@@ -3081,7 +3079,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://karnatakagraminbank.com/",
-      "lastVerified": "2026-11-16T08:49:32.987Z",
+      "lastVerified": "2026-11-30T10:51:27.679Z",
       "verificationStatus": "circular_verified"
     },
     "mgb-bank": {
@@ -3109,7 +3107,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://mahagramin.bank.in/",
-      "lastVerified": "2026-11-16T08:49:49.489Z",
+      "lastVerified": "2026-11-30T10:51:44.180Z",
       "verificationStatus": "circular_verified"
     },
     "bggb-bank": {
@@ -3137,7 +3135,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://bggb.in/",
-      "lastVerified": "2026-11-16T08:50:05.992Z",
+      "lastVerified": "2026-11-30T10:51:44.773Z",
       "verificationStatus": "circular_verified"
     },
     "aryavart-bank": {
@@ -3165,7 +3163,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://aryavart-rrb.com/",
-      "lastVerified": "2026-11-16T08:50:07.641Z",
+      "lastVerified": "2026-11-30T10:51:46.763Z",
       "verificationStatus": "circular_verified"
     },
     "jkgb-bank": {
@@ -3193,7 +3191,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://jkgb.in/",
-      "lastVerified": "2026-11-16T08:50:10.629Z",
+      "lastVerified": "2026-11-30T10:51:50.209Z",
       "verificationStatus": "circular_verified"
     },
     "dbgb-bank": {
@@ -3221,7 +3219,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://dbgb.in/",
-      "lastVerified": "2026-11-16T08:50:12.711Z",
+      "lastVerified": "2026-11-30T10:51:52.727Z",
       "verificationStatus": "circular_verified"
     },
     "ogb-bank": {
@@ -3249,7 +3247,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://odishabank.in/",
-      "lastVerified": "2026-11-16T08:50:13.876Z",
+      "lastVerified": "2026-11-30T10:51:53.880Z",
       "verificationStatus": "circular_verified"
     },
     "rmgb-bank": {
@@ -3277,7 +3275,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://rmgb.in/",
-      "lastVerified": "2026-11-16T08:50:30.379Z",
+      "lastVerified": "2026-11-30T10:52:10.381Z",
       "verificationStatus": "circular_verified"
     },
     "bgvb-bank": {
@@ -3305,7 +3303,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://bgvb.in/",
-      "lastVerified": "2026-11-16T08:50:30.775Z",
+      "lastVerified": "2026-11-30T10:52:10.922Z",
       "verificationStatus": "circular_verified"
     },
     "agvb-bank": {
@@ -3333,7 +3331,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://agvbank.co.in/",
-      "lastVerified": "2026-11-16T08:50:31.324Z",
+      "lastVerified": "2026-11-30T10:52:11.481Z",
       "verificationStatus": "circular_verified"
     },
     "tngb-bank": {
@@ -3361,7 +3359,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.tamilnadugramabank.com/",
-      "lastVerified": "2026-11-16T08:50:32.197Z",
+      "lastVerified": "2026-11-30T10:52:12.428Z",
       "verificationStatus": "circular_verified"
     },
     "mgb-mp-bank": {
@@ -3389,7 +3387,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://mgbank.co.in/",
-      "lastVerified": "2026-11-16T08:50:32.763Z",
+      "lastVerified": "2026-11-30T10:52:12.982Z",
       "verificationStatus": "circular_verified"
     }
   }
