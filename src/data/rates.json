@@ -686,11 +686,11 @@
       "fdSupported": true,
       "rdSupported": true,
       "status": "active",
-      "baseRate": 10.2,
+      "baseRate": 7.25,
       "ratesByTenure": {
-        "12": 10,
-        "24": 10.2,
-        "36": 10.2,
+        "12": 6.75,
+        "24": 7.25,
+        "36": 6.65,
         "60": 6.65
       },
       "seniorBonusByTenure": {
@@ -2601,11 +2601,11 @@
       "verificationStatus": "circular_verified"
     },
     "indusind-bank": {
-      "baseRate": 10.2,
+      "baseRate": 7.25,
       "ratesByTenure": {
-        "12": 10,
-        "24": 10.2,
-        "36": 10.2,
+        "12": 6.75,
+        "24": 7.25,
+        "36": 6.65,
         "60": 6.65
       },
       "seniorBonusByTenure": {
