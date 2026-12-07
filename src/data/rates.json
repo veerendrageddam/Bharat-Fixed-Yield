@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T10:52:12.982Z",
+  "lastUpdated": "2026-12-07T10:49:42.489Z",
   "version": "2.2.0",
   "source": "RBI Scheduled Bank Disclosures, MoF Gazettes & Official Rate Cards",
   "banks": {
@@ -341,7 +341,7 @@
       "status": "active",
       "baseRate": 7.2,
       "ratesByTenure": {
-        "12": 7.25,
+        "12": 7.5,
         "24": 7.25,
         "36": 7.2,
         "60": 6.5,
@@ -360,7 +360,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0.1,
-      "lastVerified": "2026-11-30T10:49:49.156Z",
+      "lastVerified": "2026-12-07T10:47:18.119Z",
       "sourceUrl": "https://www.ujjivansfb.bank.in/personal/deposits/regular-fixed-deposits",
       "circularUrl": "https://www.ujjivansfb.bank.in/personal/deposits/regular-fixed-deposits",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -590,7 +590,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-30T10:50:20.712Z",
+      "lastVerified": "2026-12-07T10:47:50.351Z",
       "sourceUrl": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "circularUrl": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "effectiveDate": "w.e.f. August 20, 2024",
@@ -651,7 +651,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-30T10:50:24.578Z",
+      "lastVerified": "2026-12-07T10:47:53.811Z",
       "sourceUrl": "https://www.idfcfirstbank.com/interest-rate/deposits",
       "circularUrl": "https://www.idfcfirstbank.com/interest-rate/deposits",
       "effectiveDate": "w.e.f. October 16, 2024",
@@ -665,7 +665,7 @@
       "name": "IndusInd Bank",
       "subTitle": "Premier Scheduled Private Lender • Industry-Leading Private Sector FD Yields",
       "category": "private",
-      "badge": "Top Private Bank Yield (7.25% / 7.85% Senior)",
+      "badge": "Highest Private Bank Yield (7.75%)",
       "categoryTag": "Private Bank (CRISIL AA+)",
       "ratingAgency": "CRISIL",
       "rating": "AA+ / Stable",
@@ -702,16 +702,16 @@
           "name": "IndusInd 2Y-3Y Peak",
           "days": 730,
           "rate": 7.25,
+          "badge": "Peak IndusInd 7.25%",
           "seniorBonus": 0.6,
-          "superSeniorBonus": 0.75,
-          "badge": "Peak IndusInd 7.25%"
+          "superSeniorBonus": 0.75
         }
       ],
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-30T10:50:27.316Z",
-      "sourceUrl": "https://www.indusind.com/",
+      "lastVerified": "2026-12-07T10:47:57.810Z",
+      "sourceUrl": "https://www.indusind.com/in/en/personal/rates/deposit-rates.html",
       "circularUrl": "https://www.indusind.com/in/en/personal/rates/deposit-rates.html",
       "effectiveDate": "w.e.f. October 30, 2024",
       "callable": true,
@@ -766,7 +766,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-30T10:50:28.407Z",
+      "lastVerified": "2026-12-07T10:47:59.115Z",
       "sourceUrl": "https://www.yesbank.in/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rates",
       "circularUrl": "https://www.yesbank.in/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rates",
       "effectiveDate": "w.e.f. August 5, 2024",
@@ -822,7 +822,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0,
-      "lastVerified": "2026-11-30T10:50:31.271Z",
+      "lastVerified": "2026-12-07T10:48:01.720Z",
       "sourceUrl": "https://www.federalbank.co.in/",
       "circularUrl": "https://www.federalbank.co.in/deposit-rate",
       "effectiveDate": "w.e.f. September 16, 2024",
@@ -940,7 +940,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
-      "lastVerified": "2026-11-30T10:50:50.881Z",
+      "lastVerified": "2026-12-07T10:48:22.004Z",
       "sourceUrl": "https://www.bankofbaroda.in/interest-rates-and-service-charges/deposit-interest-rates",
       "circularUrl": "https://www.bankofbaroda.in/interest-rates-and-service-charges/deposit-interest-rates",
       "effectiveDate": "w.e.f. October 3, 2024",
@@ -996,7 +996,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.8,
       "womenBonus": 0.15,
-      "lastVerified": "2026-11-30T10:50:55.485Z",
+      "lastVerified": "2026-12-07T10:48:24.619Z",
       "sourceUrl": "https://www.pnbindia.in/deposit-interest-rates.html",
       "circularUrl": "https://www.pnbindia.in/deposit-interest-rates.html",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1052,7 +1052,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0.1,
-      "lastVerified": "2026-11-30T10:51:11.986Z",
+      "lastVerified": "2026-12-07T10:48:41.119Z",
       "sourceUrl": "https://www.unionbankofindia.co.in/english/interest-rates.aspx",
       "fallbackUrls": [
         "https://www.unionbankofindia.co.in/"
@@ -1111,7 +1111,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.75,
       "womenBonus": 0.1,
-      "lastVerified": "2026-11-30T10:51:13.662Z",
+      "lastVerified": "2026-12-07T10:48:43.004Z",
       "sourceUrl": "https://canarabank.com/interest-rates-deposit",
       "circularUrl": "https://canarabank.com/interest-rates-deposit",
       "effectiveDate": "w.e.f. October 5, 2024",
@@ -1172,7 +1172,7 @@
       "seniorBonus": 0.5,
       "superSeniorBonus": 0.65,
       "womenBonus": 0.1,
-      "lastVerified": "2026-11-30T10:51:13.740Z",
+      "lastVerified": "2026-12-07T10:48:43.121Z",
       "sourceUrl": "https://bankofindia.co.in/interest-rates/deposit-rates",
       "fallbackUrls": [
         "https://bankofindia.co.in/deposit-interest-rates",
@@ -1235,7 +1235,7 @@
           "badge": "Special 400D (7.30%)"
         }
       ],
-      "lastVerified": "2026-11-30T10:51:17.434Z",
+      "lastVerified": "2026-12-07T10:48:45.482Z",
       "sourceUrl": "https://www.saraswatbank.com/",
       "circularUrl": "https://www.saraswatbank.com/",
       "effectiveDate": "w.e.f. September 10, 2024",
@@ -1289,7 +1289,7 @@
       "seniorBonus": 0,
       "superSeniorBonus": 0,
       "womenBonus": 0,
-      "lastVerified": "2026-11-30T10:51:19.133Z",
+      "lastVerified": "2026-12-07T10:48:47.194Z",
       "sourceUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
       "circularUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
       "effectiveDate": "w.e.f. October 1, 2024 (MoF Order Q3 FY25)",
@@ -1343,7 +1343,7 @@
       "seniorBonus": 0,
       "superSeniorBonus": 0,
       "womenBonus": 0,
-      "lastVerified": "2026-11-30T10:51:20.247Z",
+      "lastVerified": "2026-12-07T10:48:48.196Z",
       "sourceUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
       "circularUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
       "effectiveDate": "w.e.f. October 1, 2024 (MoF Order Q3 FY25)",
@@ -1401,7 +1401,7 @@
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
       "sourceUrl": "https://apgb.bank.in/banking-products/deposits/deposit-interest-rates",
-      "lastVerified": "2026-11-30T10:51:22.831Z",
+      "lastVerified": "2026-12-07T10:48:50.252Z",
       "circularUrl": "https://apgb.bank.in/banking-products/deposits/deposit-interest-rates",
       "effectiveDate": "w.e.f. October 1, 2024",
       "callable": true,
@@ -1479,7 +1479,7 @@
       "fallbackUrls": [
         "https://tgb.bank.in/"
       ],
-      "lastVerified": "2026-11-30T10:51:24.089Z",
+      "lastVerified": "2026-12-07T10:48:51.407Z",
       "circularUrl": "https://tgb.bank.in/deposit-interest-rates",
       "effectiveDate": "w.e.f. August 1, 2024",
       "callable": true,
@@ -1535,7 +1535,7 @@
           "badge": "Special 444D (7.25%)"
         }
       ],
-      "lastVerified": "2026-11-30T10:51:25.046Z",
+      "lastVerified": "2026-12-07T10:48:52.500Z",
       "sourceUrl": "https://keralagbank.com/",
       "circularUrl": "https://keralagbank.com/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1592,7 +1592,7 @@
           "badge": "Special 444D (7.25%)"
         }
       ],
-      "lastVerified": "2026-11-30T10:51:27.679Z",
+      "lastVerified": "2026-12-07T10:48:55.590Z",
       "sourceUrl": "https://karnatakagraminbank.com/",
       "circularUrl": "https://karnatakagraminbank.com/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1649,7 +1649,7 @@
           "badge": "Special 400D (7.15%)"
         }
       ],
-      "lastVerified": "2026-11-30T10:51:44.180Z",
+      "lastVerified": "2026-12-07T10:49:12.089Z",
       "sourceUrl": "https://mahagramin.bank.in/",
       "fallbackUrls": [
         "https://mahagramin.in/"
@@ -1709,7 +1709,7 @@
           "badge": "Special 399D (7.20%)"
         }
       ],
-      "lastVerified": "2026-11-30T10:51:44.773Z",
+      "lastVerified": "2026-12-07T10:49:12.652Z",
       "sourceUrl": "https://bggb.in/",
       "circularUrl": "https://bggb.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1766,7 +1766,7 @@
           "badge": "Special 666D (7.25%)"
         }
       ],
-      "lastVerified": "2026-11-30T10:51:46.763Z",
+      "lastVerified": "2026-12-07T10:49:14.626Z",
       "sourceUrl": "https://aryavart-rrb.com/",
       "circularUrl": "https://aryavart-rrb.com/",
       "effectiveDate": "w.e.f. September 1, 2024",
@@ -1824,7 +1824,7 @@
           "badge": "Special 444D (7.20%)"
         }
       ],
-      "lastVerified": "2026-11-30T10:51:50.209Z",
+      "lastVerified": "2026-12-07T10:49:18.284Z",
       "sourceUrl": "https://jkgb.in/",
       "circularUrl": "https://jkgb.in/",
       "effectiveDate": "w.e.f. September 15, 2024",
@@ -1882,7 +1882,7 @@
       "superSeniorBonus": 0.8,
       "womenBonus": 0.15,
       "sourceUrl": "https://dbgb.in/",
-      "lastVerified": "2026-11-30T10:51:52.727Z",
+      "lastVerified": "2026-12-07T10:49:22.208Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://dbgb.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1942,7 +1942,7 @@
       "fallbackUrls": [
         "https://odishabank.bank.in/"
       ],
-      "lastVerified": "2026-11-30T10:51:53.880Z",
+      "lastVerified": "2026-12-07T10:49:23.431Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://odishabank.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -1999,7 +1999,7 @@
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
       "sourceUrl": "https://rmgb.in/",
-      "lastVerified": "2026-11-30T10:52:10.381Z",
+      "lastVerified": "2026-12-07T10:49:39.932Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://rmgb.in/",
       "effectiveDate": "w.e.f. June 15, 2024",
@@ -2056,7 +2056,7 @@
       "superSeniorBonus": 0.8,
       "womenBonus": 0.15,
       "sourceUrl": "https://bgvb.in/",
-      "lastVerified": "2026-11-30T10:52:10.922Z",
+      "lastVerified": "2026-12-07T10:49:40.449Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://bgvb.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -2113,7 +2113,7 @@
       "superSeniorBonus": 0.8,
       "womenBonus": 0.15,
       "sourceUrl": "https://agvbank.co.in/",
-      "lastVerified": "2026-11-30T10:52:11.481Z",
+      "lastVerified": "2026-12-07T10:49:41.018Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://agvbank.co.in/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -2170,7 +2170,7 @@
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
       "sourceUrl": "https://www.tamilnadugramabank.com/",
-      "lastVerified": "2026-11-30T10:52:12.428Z",
+      "lastVerified": "2026-12-07T10:49:41.912Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://www.tamilnadugramabank.com/",
       "effectiveDate": "w.e.f. October 1, 2024",
@@ -2227,7 +2227,7 @@
       "superSeniorBonus": 0.75,
       "womenBonus": 0.15,
       "sourceUrl": "https://mgbank.co.in/",
-      "lastVerified": "2026-11-30T10:52:12.982Z",
+      "lastVerified": "2026-12-07T10:49:42.489Z",
       "verificationStatus": "circular_verified",
       "circularUrl": "https://mgbank.co.in/",
       "effectiveDate": "w.e.f. June 15, 2024",
@@ -2266,7 +2266,9 @@
         "12": 7.85,
         "24": 8,
         "36": 8.15,
-        "60": 7.75
+        "60": 7.75,
+        "84": 7.5,
+        "120": 7.5
       },
       "specialTenure": "1001 Days (8.40%)",
       "specialSchemes": [
@@ -2304,7 +2306,9 @@
         "12": 7.75,
         "24": 8.1,
         "36": 8,
-        "60": 7.5
+        "60": 7.5,
+        "84": 7.25,
+        "120": 7.25
       },
       "specialTenure": "2 Years 2 Days (8.25%)",
       "specialSchemes": [
@@ -2332,7 +2336,9 @@
         "12": 7.75,
         "24": 8,
         "36": 8,
-        "60": 7.5
+        "60": 7.5,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "1500 Days (8.25%)",
       "specialSchemes": [
@@ -2366,7 +2372,9 @@
         "12": 7.6,
         "24": 7.8,
         "36": 7.9,
-        "60": 7.25
+        "60": 7.25,
+        "84": 7.25,
+        "120": 7.25
       },
       "specialTenure": "444 Days (8.15%)",
       "specialSchemes": [
@@ -2399,7 +2407,9 @@
         "12": 7.25,
         "24": 7.5,
         "36": 7.5,
-        "60": 7.25
+        "60": 7.25,
+        "84": 7.25,
+        "120": 7.25
       },
       "specialTenure": "18M to 24M (8.00%)",
       "specialSchemes": [
@@ -2424,10 +2434,12 @@
     "ujjivan-sfb": {
       "baseRate": 7.2,
       "ratesByTenure": {
-        "12": 7.25,
+        "12": 7.5,
         "24": 7.25,
         "36": 7.2,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "560 Days (8.05%)",
       "specialSchemes": [
@@ -2446,7 +2458,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.ujjivansfb.bank.in/personal/deposits/regular-fixed-deposits",
-      "lastVerified": "2026-11-30T10:49:49.156Z",
+      "lastVerified": "2026-12-07T10:47:18.119Z",
       "verificationStatus": "live_synced"
     },
     "hdfc-bank": {
@@ -2455,7 +2467,9 @@
         "12": 6.6,
         "24": 7,
         "36": 7,
-        "60": 7
+        "60": 7,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "55 Months (7.40%)",
       "specialSchemes": [
@@ -2489,7 +2503,9 @@
         "12": 6.7,
         "24": 7.2,
         "36": 7,
-        "60": 7
+        "60": 7,
+        "84": 6.9,
+        "120": 6.9
       },
       "specialTenure": "15M to 18M (7.25%)",
       "specialSchemes": [
@@ -2517,7 +2533,9 @@
         "12": 6.7,
         "24": 7.1,
         "36": 7.1,
-        "60": 7
+        "60": 7,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "17 Months (7.20%)",
       "specialSchemes": [
@@ -2545,7 +2563,9 @@
         "12": 7.1,
         "24": 7.15,
         "36": 7,
-        "60": 6.2
+        "60": 6.2,
+        "84": 6.2,
+        "120": 6.2
       },
       "specialTenure": "390 Days (7.40%)",
       "specialSchemes": [
@@ -2564,7 +2584,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
-      "lastVerified": "2026-11-30T10:50:20.712Z",
+      "lastVerified": "2026-12-07T10:47:50.351Z",
       "verificationStatus": "circular_verified"
     },
     "idfc-first-bank": {
@@ -2573,7 +2593,9 @@
         "12": 6.5,
         "24": 7.25,
         "36": 7.25,
-        "60": 7
+        "60": 7,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "500 Days (7.90%)",
       "specialSchemes": [
@@ -2597,7 +2619,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.idfcfirstbank.com/interest-rate/deposits",
-      "lastVerified": "2026-11-30T10:50:24.578Z",
+      "lastVerified": "2026-12-07T10:47:53.811Z",
       "verificationStatus": "circular_verified"
     },
     "indusind-bank": {
@@ -2608,18 +2630,15 @@
         "36": 6.65,
         "60": 6.65
       },
-      "seniorBonusByTenure": {
-        "24": 0.6
-      },
       "specialTenure": "2 Years to < 3 Years (7.25%)",
       "specialSchemes": [
         {
           "name": "IndusInd 2Y-3Y Peak",
           "days": 730,
           "rate": 7.25,
+          "badge": "Peak IndusInd 7.25%",
           "seniorBonus": 0.6,
-          "superSeniorBonus": 0.75,
-          "badge": "Peak IndusInd 7.25%"
+          "superSeniorBonus": 0.75
         }
       ],
       "seniorBonus": 0.5,
@@ -2629,9 +2648,9 @@
       "effectiveDate": "w.e.f. October 30, 2024",
       "callable": true,
       "retailCapCr": 3,
-      "sourceUrl": "https://www.indusind.com/",
-      "lastVerified": "2026-11-30T10:50:27.316Z",
-      "verificationStatus": "live_synced"
+      "sourceUrl": "https://www.indusind.com/in/en/personal/rates/deposit-rates.html",
+      "lastVerified": "2026-12-07T10:47:57.810Z",
+      "verificationStatus": "circular_verified"
     },
     "yes-bank": {
       "baseRate": 7.25,
@@ -2639,7 +2658,9 @@
         "12": 7.25,
         "24": 7.75,
         "36": 7.25,
-        "60": 7.25
+        "60": 7.25,
+        "84": 7.25,
+        "120": 7.25
       },
       "specialTenure": "18 Months (7.75%)",
       "specialSchemes": [
@@ -2658,7 +2679,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.yesbank.in/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rates",
-      "lastVerified": "2026-11-30T10:50:28.407Z",
+      "lastVerified": "2026-12-07T10:47:59.115Z",
       "verificationStatus": "circular_verified"
     },
     "federal-bank": {
@@ -2667,7 +2688,9 @@
         "12": 6.6,
         "24": 6.9,
         "36": 6.7,
-        "60": 6.6
+        "60": 6.6,
+        "84": 6.6,
+        "120": 6.6
       },
       "specialTenure": "400 Days (7.40%)",
       "specialSchemes": [
@@ -2686,7 +2709,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.federalbank.co.in/",
-      "lastVerified": "2026-11-30T10:50:31.271Z",
+      "lastVerified": "2026-12-07T10:48:01.720Z",
       "verificationStatus": "live_synced"
     },
     "sbi-bank": {
@@ -2695,7 +2718,9 @@
         "12": 6.8,
         "24": 7,
         "36": 6.75,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days Amrit Vrishti (7.25%)",
       "specialSchemes": [
@@ -2729,7 +2754,9 @@
         "12": 6.85,
         "24": 7.15,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "399 Days Tiranga Plus (7.25%)",
       "specialSchemes": [
@@ -2748,7 +2775,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.bankofbaroda.in/interest-rates-and-service-charges/deposit-interest-rates",
-      "lastVerified": "2026-11-30T10:50:50.881Z",
+      "lastVerified": "2026-12-07T10:48:22.004Z",
       "verificationStatus": "circular_verified"
     },
     "pnb-bank": {
@@ -2757,7 +2784,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days PNB Uttam (7.25%)",
       "specialSchemes": [
@@ -2776,7 +2805,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.pnbindia.in/deposit-interest-rates.html",
-      "lastVerified": "2026-11-30T10:50:55.485Z",
+      "lastVerified": "2026-12-07T10:48:24.619Z",
       "verificationStatus": "circular_verified"
     },
     "union-bank": {
@@ -2785,7 +2814,9 @@
         "12": 6.75,
         "24": 6.75,
         "36": 6.7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "333 Days Union Samriddhi (7.40%)",
       "specialSchemes": [
@@ -2804,7 +2835,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.unionbankofindia.co.in/english/interest-rates.aspx",
-      "lastVerified": "2026-11-30T10:51:11.986Z",
+      "lastVerified": "2026-12-07T10:48:41.119Z",
       "verificationStatus": "circular_verified"
     },
     "canara-bank": {
@@ -2813,7 +2844,9 @@
         "12": 6.85,
         "24": 6.85,
         "36": 6.8,
-        "60": 6.7
+        "60": 6.7,
+        "84": 6.7,
+        "120": 6.7
       },
       "specialTenure": "444 Days Canara Dhanvarsha (7.25%)",
       "specialSchemes": [
@@ -2832,7 +2865,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://canarabank.com/interest-rates-deposit",
-      "lastVerified": "2026-11-30T10:51:13.662Z",
+      "lastVerified": "2026-12-07T10:48:43.004Z",
       "verificationStatus": "circular_verified"
     },
     "bank-of-india": {
@@ -2841,7 +2874,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 6.5,
-        "60": 6
+        "60": 6,
+        "84": 6,
+        "120": 6
       },
       "specialTenure": "666 Days Star Dhan Vriddhi (7.30%)",
       "specialSchemes": [
@@ -2865,7 +2900,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://bankofindia.co.in/interest-rates/deposit-rates",
-      "lastVerified": "2026-11-30T10:51:13.740Z",
+      "lastVerified": "2026-12-07T10:48:43.121Z",
       "verificationStatus": "circular_verified"
     },
     "saraswat-bank": {
@@ -2874,7 +2909,9 @@
         "12": 7,
         "24": 7,
         "36": 7,
-        "60": 6.75
+        "60": 6.75,
+        "84": 6.75,
+        "120": 6.75
       },
       "specialTenure": "400 Days (7.30%)",
       "specialSchemes": [
@@ -2893,7 +2930,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.saraswatbank.com/",
-      "lastVerified": "2026-11-30T10:51:17.434Z",
+      "lastVerified": "2026-12-07T10:48:45.482Z",
       "verificationStatus": "circular_verified"
     },
     "post-office-potd": {
@@ -2921,7 +2958,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
-      "lastVerified": "2026-11-30T10:51:19.133Z",
+      "lastVerified": "2026-12-07T10:48:47.194Z",
       "verificationStatus": "official_gazette"
     },
     "post-office-pord": {
@@ -2949,7 +2986,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",
-      "lastVerified": "2026-11-30T10:51:20.247Z",
+      "lastVerified": "2026-12-07T10:48:48.196Z",
       "verificationStatus": "official_gazette"
     },
     "apgb-bank": {
@@ -2958,7 +2995,9 @@
         "12": 7,
         "24": 6.65,
         "36": 6.65,
-        "60": 6.65
+        "60": 6.65,
+        "84": 6.65,
+        "120": 6.65
       },
       "specialTenure": "1 Year (7.00%)",
       "specialSchemes": [
@@ -2977,7 +3016,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://apgb.bank.in/banking-products/deposits/deposit-interest-rates",
-      "lastVerified": "2026-11-30T10:51:22.831Z",
+      "lastVerified": "2026-12-07T10:48:50.252Z",
       "verificationStatus": "live_synced"
     },
     "tgb-bank": {
@@ -2986,7 +3025,9 @@
         "12": 6.45,
         "24": 6.45,
         "36": 6.5,
-        "60": 7
+        "60": 7,
+        "84": 7,
+        "120": 7
       },
       "specialTenure": "1000 Days TGB Sahasra (7.50%)",
       "specialSchemes": [
@@ -3023,7 +3064,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://tgb.bank.in/deposit-interest-rates",
-      "lastVerified": "2026-11-30T10:51:24.089Z",
+      "lastVerified": "2026-12-07T10:48:51.407Z",
       "verificationStatus": "live_synced"
     },
     "kgb-bank": {
@@ -3032,7 +3073,9 @@
         "12": 6.9,
         "24": 6.85,
         "36": 6.8,
-        "60": 6.7
+        "60": 6.7,
+        "84": 6.7,
+        "120": 6.7
       },
       "specialTenure": "444 Days Special (7.25%)",
       "specialSchemes": [
@@ -3051,7 +3094,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://keralagbank.com/",
-      "lastVerified": "2026-11-30T10:51:25.046Z",
+      "lastVerified": "2026-12-07T10:48:52.500Z",
       "verificationStatus": "circular_verified"
     },
     "kagb-bank": {
@@ -3060,7 +3103,9 @@
         "12": 6.85,
         "24": 6.85,
         "36": 6.8,
-        "60": 6.7
+        "60": 6.7,
+        "84": 6.7,
+        "120": 6.7
       },
       "specialTenure": "444 Days (7.25%)",
       "specialSchemes": [
@@ -3079,7 +3124,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://karnatakagraminbank.com/",
-      "lastVerified": "2026-11-30T10:51:27.679Z",
+      "lastVerified": "2026-12-07T10:48:55.590Z",
       "verificationStatus": "circular_verified"
     },
     "mgb-bank": {
@@ -3088,7 +3133,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days (7.15%)",
       "specialSchemes": [
@@ -3107,7 +3154,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://mahagramin.bank.in/",
-      "lastVerified": "2026-11-30T10:51:44.180Z",
+      "lastVerified": "2026-12-07T10:49:12.089Z",
       "verificationStatus": "circular_verified"
     },
     "bggb-bank": {
@@ -3116,7 +3163,9 @@
         "12": 6.85,
         "24": 7,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "399 Days (7.20%)",
       "specialSchemes": [
@@ -3135,7 +3184,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://bggb.in/",
-      "lastVerified": "2026-11-30T10:51:44.773Z",
+      "lastVerified": "2026-12-07T10:49:12.652Z",
       "verificationStatus": "circular_verified"
     },
     "aryavart-bank": {
@@ -3144,7 +3193,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 6.5,
-        "60": 6
+        "60": 6,
+        "84": 6,
+        "120": 6
       },
       "specialTenure": "666 Days (7.25%)",
       "specialSchemes": [
@@ -3163,7 +3214,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://aryavart-rrb.com/",
-      "lastVerified": "2026-11-30T10:51:46.763Z",
+      "lastVerified": "2026-12-07T10:49:14.626Z",
       "verificationStatus": "circular_verified"
     },
     "jkgb-bank": {
@@ -3172,7 +3223,9 @@
         "12": 6.8,
         "24": 6.75,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days (7.20%)",
       "specialSchemes": [
@@ -3191,7 +3244,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://jkgb.in/",
-      "lastVerified": "2026-11-30T10:51:50.209Z",
+      "lastVerified": "2026-12-07T10:49:18.284Z",
       "verificationStatus": "circular_verified"
     },
     "dbgb-bank": {
@@ -3200,7 +3253,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days DBGB Uttam (7.20%)",
       "specialSchemes": [
@@ -3219,7 +3274,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://dbgb.in/",
-      "lastVerified": "2026-11-30T10:51:52.727Z",
+      "lastVerified": "2026-12-07T10:49:22.208Z",
       "verificationStatus": "circular_verified"
     },
     "ogb-bank": {
@@ -3228,7 +3283,9 @@
         "12": 6.85,
         "24": 6.85,
         "36": 6.5,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days (7.25%)",
       "specialSchemes": [
@@ -3247,7 +3304,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://odishabank.in/",
-      "lastVerified": "2026-11-30T10:51:53.880Z",
+      "lastVerified": "2026-12-07T10:49:23.431Z",
       "verificationStatus": "circular_verified"
     },
     "rmgb-bank": {
@@ -3256,7 +3313,9 @@
         "12": 6.8,
         "24": 7,
         "36": 6.75,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days (7.25%)",
       "specialSchemes": [
@@ -3275,7 +3334,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://rmgb.in/",
-      "lastVerified": "2026-11-30T10:52:10.381Z",
+      "lastVerified": "2026-12-07T10:49:39.932Z",
       "verificationStatus": "circular_verified"
     },
     "bgvb-bank": {
@@ -3284,7 +3343,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days (7.20%)",
       "specialSchemes": [
@@ -3303,7 +3364,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://bgvb.in/",
-      "lastVerified": "2026-11-30T10:52:10.922Z",
+      "lastVerified": "2026-12-07T10:49:40.449Z",
       "verificationStatus": "circular_verified"
     },
     "agvb-bank": {
@@ -3312,7 +3373,9 @@
         "12": 6.8,
         "24": 6.8,
         "36": 7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days (7.20%)",
       "specialSchemes": [
@@ -3331,7 +3394,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://agvbank.co.in/",
-      "lastVerified": "2026-11-30T10:52:11.481Z",
+      "lastVerified": "2026-12-07T10:49:41.018Z",
       "verificationStatus": "circular_verified"
     },
     "tngb-bank": {
@@ -3340,7 +3403,9 @@
         "12": 6.85,
         "24": 6.85,
         "36": 6.7,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "400 Days (7.25%)",
       "specialSchemes": [
@@ -3359,7 +3424,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://www.tamilnadugramabank.com/",
-      "lastVerified": "2026-11-30T10:52:12.428Z",
+      "lastVerified": "2026-12-07T10:49:41.912Z",
       "verificationStatus": "circular_verified"
     },
     "mgb-mp-bank": {
@@ -3368,7 +3433,9 @@
         "12": 6.8,
         "24": 7,
         "36": 6.75,
-        "60": 6.5
+        "60": 6.5,
+        "84": 6.5,
+        "120": 6.5
       },
       "specialTenure": "444 Days (7.25%)",
       "specialSchemes": [
@@ -3387,7 +3454,7 @@
       "callable": true,
       "retailCapCr": 3,
       "sourceUrl": "https://mgbank.co.in/",
-      "lastVerified": "2026-11-30T10:52:12.982Z",
+      "lastVerified": "2026-12-07T10:49:42.489Z",
       "verificationStatus": "circular_verified"
     }
   }
