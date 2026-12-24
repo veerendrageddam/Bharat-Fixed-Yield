@@ -2,7 +2,7 @@
   "unity-sfb": {
     "bankId": "unity-sfb",
     "sourceUrl": "https://www.unitybank.co.in/",
-    "lastChecked": "2026-12-22T11:14:33.704Z",
+    "lastChecked": "2026-12-24T11:17:40.873Z",
     "contentHash": "51d149e6a80f94c4",
     "status": "unchanged",
     "consecutiveFailures": 0
@@ -10,31 +10,31 @@
   "utkarsh-sfb": {
     "bankId": "utkarsh-sfb",
     "sourceUrl": "https://www.utkarsh.bank/",
-    "lastChecked": "2026-12-22T11:14:41.145Z",
+    "lastChecked": "2026-12-24T11:17:47.635Z",
     "contentHash": "4473b1f7838e19af",
-    "status": "modified",
+    "status": "unchanged",
     "consecutiveFailures": 0
   },
   "equitas-sfb": {
     "bankId": "equitas-sfb",
     "sourceUrl": "https://www.equitasbank.com/",
-    "lastChecked": "2026-12-22T11:14:45.164Z",
+    "lastChecked": "2026-12-24T11:17:50.438Z",
     "contentHash": "42721e0f193148ba",
-    "status": "modified",
+    "status": "unchanged",
     "consecutiveFailures": 0
   },
   "ujjivan-sfb": {
     "bankId": "ujjivan-sfb",
     "sourceUrl": "https://www.ujjivansfb.in/",
-    "lastChecked": "2026-12-22T11:14:45.971Z",
+    "lastChecked": "2026-12-24T11:17:51.252Z",
     "contentHash": "609c88655c94e6a6",
     "status": "unreachable",
-    "consecutiveFailures": 14
+    "consecutiveFailures": 15
   },
   "hdfc-bank": {
     "bankId": "hdfc-bank",
     "sourceUrl": "https://netbanking.hdfcbank.com/",
-    "lastChecked": "2026-12-22T11:14:48.323Z",
+    "lastChecked": "2026-12-24T11:17:54.109Z",
     "contentHash": "9347b74d813c9819",
     "status": "unchanged",
     "consecutiveFailures": 0
@@ -42,47 +42,47 @@
   "icici-bank": {
     "bankId": "icici-bank",
     "sourceUrl": "https://www.icicibank.com/",
-    "lastChecked": "2026-12-22T11:14:48.628Z",
+    "lastChecked": "2026-12-24T11:17:54.630Z",
     "contentHash": "1a32df744b499c54",
-    "status": "modified",
+    "status": "unchanged",
     "consecutiveFailures": 0
   },
   "axis-bank": {
     "bankId": "axis-bank",
     "sourceUrl": "https://www.axisbank.com/",
-    "lastChecked": "2026-12-22T11:14:49.003Z",
-    "contentHash": "835ccd71feffe6d7",
+    "lastChecked": "2026-12-24T11:17:55.051Z",
+    "contentHash": "fb8c4069551d936f",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "kotak-bank": {
     "bankId": "kotak-bank",
     "sourceUrl": "https://www.kotak.com/",
-    "lastChecked": "2026-12-22T11:14:50.643Z",
+    "lastChecked": "2026-12-24T11:17:56.833Z",
     "contentHash": "2bbd0ca631c2ed72",
-    "status": "modified",
+    "status": "unchanged",
     "consecutiveFailures": 0
   },
   "idfc-first-bank": {
     "bankId": "idfc-first-bank",
     "sourceUrl": "https://www.idfcfirstbank.com/",
-    "lastChecked": "2026-12-22T11:14:52.630Z",
-    "contentHash": "cada477ffb06dc50",
+    "lastChecked": "2026-12-24T11:17:58.914Z",
+    "contentHash": "301e3e551c8c77cd",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "indusind-bank": {
     "bankId": "indusind-bank",
     "sourceUrl": "https://www.indusind.com/",
-    "lastChecked": "2026-12-22T11:14:53.348Z",
+    "lastChecked": "2026-12-24T11:17:59.661Z",
     "contentHash": "1731debda763a7e6",
     "status": "unreachable",
-    "consecutiveFailures": 5
+    "consecutiveFailures": 6
   },
   "yes-bank": {
     "bankId": "yes-bank",
     "sourceUrl": "https://www.yesbank.in/",
-    "lastChecked": "2026-12-22T11:14:53.563Z",
+    "lastChecked": "2026-12-24T11:18:01.277Z",
     "contentHash": "e3b0c44298fc1c14",
     "status": "unchanged",
     "consecutiveFailures": 0
@@ -90,87 +90,87 @@
   "federal-bank": {
     "bankId": "federal-bank",
     "sourceUrl": "https://www.federalbank.co.in/",
-    "lastChecked": "2026-12-22T11:14:55.657Z",
-    "contentHash": "3aedc371a6c38861",
+    "lastChecked": "2026-12-24T11:18:03.508Z",
+    "contentHash": "0f7643ce7c09a5f5",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "sbi-bank": {
     "bankId": "sbi-bank",
     "sourceUrl": "https://www.onlinesbi.sbi/",
-    "lastChecked": "2026-12-22T11:14:57.812Z",
+    "lastChecked": "2026-12-24T11:18:05.670Z",
     "contentHash": "342de22cd597baa7",
-    "status": "unchanged",
-    "consecutiveFailures": 0
+    "status": "unreachable",
+    "consecutiveFailures": 1
   },
   "bank-of-baroda": {
     "bankId": "bank-of-baroda",
     "sourceUrl": "https://www.bankofbaroda.in/",
-    "lastChecked": "2026-12-22T11:15:06.953Z",
-    "contentHash": "8f471d7204684b42",
+    "lastChecked": "2026-12-24T11:18:15.223Z",
+    "contentHash": "0531a2a92dc69f46",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "pnb-bank": {
     "bankId": "pnb-bank",
     "sourceUrl": "https://www.pnbindia.in/",
-    "lastChecked": "2026-12-22T11:15:10.507Z",
-    "contentHash": "a3759c55a6cdbb40",
+    "lastChecked": "2026-12-24T11:18:18.859Z",
+    "contentHash": "b5954e02a28b803d",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "canara-bank": {
     "bankId": "canara-bank",
     "sourceUrl": "https://canarabank.com/",
-    "lastChecked": "2026-12-22T11:15:56.135Z",
+    "lastChecked": "2026-12-24T11:19:13.017Z",
     "contentHash": "7a047f71af87f9e3",
-    "status": "modified",
-    "consecutiveFailures": 0
+    "status": "unreachable",
+    "consecutiveFailures": 1
   },
   "saraswat-bank": {
     "bankId": "saraswat-bank",
     "sourceUrl": "https://www.saraswatbank.com/",
-    "lastChecked": "2026-12-22T11:15:58.756Z",
+    "lastChecked": "2026-12-24T11:19:15.709Z",
     "contentHash": "b1ede1a29da81cad",
     "status": "unreachable",
-    "consecutiveFailures": 6
+    "consecutiveFailures": 7
   },
   "post-office-potd": {
     "bankId": "post-office-potd",
     "sourceUrl": "https://www.indiapost.gov.in/",
-    "lastChecked": "2026-12-22T11:16:00.865Z",
-    "contentHash": "252aa4915e48fd25",
+    "lastChecked": "2026-12-24T11:19:18.230Z",
+    "contentHash": "7d1823825867a63c",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "post-office-pord": {
     "bankId": "post-office-pord",
     "sourceUrl": "https://www.indiapost.gov.in/",
-    "lastChecked": "2026-12-22T11:16:00.875Z",
-    "contentHash": "252aa4915e48fd25",
+    "lastChecked": "2026-12-24T11:19:19.181Z",
+    "contentHash": "7d1823825867a63c",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "apgb-bank": {
     "bankId": "apgb-bank",
     "sourceUrl": "https://apgb.bank.in/banking-products/deposits/deposit-interest-rates",
-    "lastChecked": "2026-12-22T11:16:03.019Z",
-    "contentHash": "bd6b65fcadc99911",
+    "lastChecked": "2026-12-24T11:19:21.568Z",
+    "contentHash": "e2f72b35d11c85e5",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "kgb-bank": {
     "bankId": "kgb-bank",
     "sourceUrl": "https://kgb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:04.067Z",
+    "lastChecked": "2026-12-24T11:19:22.731Z",
     "contentHash": "932b6a893d852b8c",
     "status": "unreachable",
-    "consecutiveFailures": 2
+    "consecutiveFailures": 3
   },
   "kagb-bank": {
     "bankId": "kagb-bank",
     "sourceUrl": "https://karnatakagb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:06.380Z",
+    "lastChecked": "2026-12-24T11:19:24.527Z",
     "contentHash": "87740f9887e405d9",
     "status": "unchanged",
     "consecutiveFailures": 0
@@ -178,7 +178,7 @@
   "bggb-bank": {
     "bankId": "bggb-bank",
     "sourceUrl": "https://ggb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:30.875Z",
+    "lastChecked": "2026-12-24T11:19:49.498Z",
     "contentHash": "1ab0ea43676cec1b",
     "status": "unchanged",
     "consecutiveFailures": 0
@@ -186,23 +186,23 @@
   "aryavart-bank": {
     "bankId": "aryavart-bank",
     "sourceUrl": "https://upgb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:31.603Z",
+    "lastChecked": "2026-12-24T11:19:50.218Z",
     "contentHash": "d0036ea5abeb9bef",
     "status": "unreachable",
-    "consecutiveFailures": 14
+    "consecutiveFailures": 15
   },
   "jkgb-bank": {
     "bankId": "jkgb-bank",
     "sourceUrl": "https://www.jkgrameen.bank.in/",
-    "lastChecked": "2026-12-22T11:16:33.730Z",
-    "contentHash": "e36681e93f0c6e3f",
+    "lastChecked": "2026-12-24T11:19:52.992Z",
+    "contentHash": "d7dd28c47499dc9f",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "dbgb-bank": {
     "bankId": "dbgb-bank",
     "sourceUrl": "https://bgb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:34.922Z",
+    "lastChecked": "2026-12-24T11:19:54.421Z",
     "contentHash": "4ba116d4495cae2d",
     "status": "unchanged",
     "consecutiveFailures": 0
@@ -210,31 +210,31 @@
   "rmgb-bank": {
     "bankId": "rmgb-bank",
     "sourceUrl": "https://www.rgb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:38.965Z",
+    "lastChecked": "2026-12-24T11:19:59.993Z",
     "contentHash": "6a0b98887497ff56",
-    "status": "modified",
+    "status": "unchanged",
     "consecutiveFailures": 0
   },
   "bgvb-bank": {
     "bankId": "bgvb-bank",
     "sourceUrl": "https://www.wbgb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:43.716Z",
-    "contentHash": "f963f206e6df395e",
-    "status": "unchanged",
+    "lastChecked": "2026-12-24T11:20:11.116Z",
+    "contentHash": "ae26b37d82140a65",
+    "status": "modified",
     "consecutiveFailures": 0
   },
   "agvb-bank": {
     "bankId": "agvb-bank",
     "sourceUrl": "https://agvb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:45.039Z",
-    "contentHash": "b9418b998e9a70e3",
-    "status": "unchanged",
+    "lastChecked": "2026-12-24T11:20:12.660Z",
+    "contentHash": "0f53d5781e881fec",
+    "status": "modified",
     "consecutiveFailures": 0
   },
   "tngb-bank": {
     "bankId": "tngb-bank",
     "sourceUrl": "https://tngb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:46.728Z",
+    "lastChecked": "2026-12-24T11:20:14.495Z",
     "contentHash": "6b71d5999d2108cb",
     "status": "unchanged",
     "consecutiveFailures": 0
@@ -242,15 +242,15 @@
   "mgb-mp-bank": {
     "bankId": "mgb-mp-bank",
     "sourceUrl": "https://mpgb.bank.in/",
-    "lastChecked": "2026-12-22T11:16:47.953Z",
-    "contentHash": "66e21a010b4ad4e6",
+    "lastChecked": "2026-12-24T11:20:15.110Z",
+    "contentHash": "05deea6c9d7980f2",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "suryoday-sfb": {
     "bankId": "suryoday-sfb",
     "sourceUrl": "https://suryoday.bank.in/p/fixed-deposit",
-    "lastChecked": "2026-12-22T11:14:37.783Z",
+    "lastChecked": "2026-12-24T11:17:44.385Z",
     "contentHash": "9fc503d3dc5e428f",
     "status": "unchanged",
     "consecutiveFailures": 0
@@ -258,44 +258,44 @@
   "au-sfb": {
     "bankId": "au-sfb",
     "sourceUrl": "https://www.aubank.in/interest-rates/fixed-deposit",
-    "lastChecked": "2026-12-22T11:14:45.408Z",
+    "lastChecked": "2026-12-24T11:17:50.659Z",
     "status": "unreachable",
-    "consecutiveFailures": 14
+    "consecutiveFailures": 15
   },
   "union-bank": {
     "bankId": "union-bank",
     "sourceUrl": "https://www.unionbankofindia.co.in/english/interest-rates.aspx",
-    "lastChecked": "2026-12-22T11:15:53.409Z",
+    "lastChecked": "2026-12-24T11:19:01.418Z",
     "status": "unreachable",
-    "consecutiveFailures": 14
+    "consecutiveFailures": 15
   },
   "bank-of-india": {
     "bankId": "bank-of-india",
     "sourceUrl": "https://bankofindia.co.in/interest-rates/deposit-rates",
-    "lastChecked": "2026-12-22T11:15:56.238Z",
+    "lastChecked": "2026-12-24T11:19:13.128Z",
     "status": "unreachable",
-    "consecutiveFailures": 14
+    "consecutiveFailures": 15
   },
   "tgb-bank": {
     "bankId": "tgb-bank",
     "sourceUrl": "https://tgb.bank.in/deposit-interest-rates",
-    "lastChecked": "2026-12-22T11:16:04.017Z",
-    "contentHash": "05f2eea886299baf",
+    "lastChecked": "2026-12-24T11:19:22.658Z",
+    "contentHash": "20cc41d0caaa170d",
     "status": "modified",
     "consecutiveFailures": 0
   },
   "mgb-bank": {
     "bankId": "mgb-bank",
     "sourceUrl": "https://mahagramin.bank.in/",
-    "lastChecked": "2026-12-22T11:16:29.138Z",
+    "lastChecked": "2026-12-24T11:19:47.771Z",
     "status": "unreachable",
-    "consecutiveFailures": 14
+    "consecutiveFailures": 15
   },
   "ogb-bank": {
     "bankId": "ogb-bank",
     "sourceUrl": "https://odishabank.in/",
-    "lastChecked": "2026-12-22T11:16:37.042Z",
+    "lastChecked": "2026-12-24T11:19:56.650Z",
     "status": "unreachable",
-    "consecutiveFailures": 14
+    "consecutiveFailures": 15
   }
 }
